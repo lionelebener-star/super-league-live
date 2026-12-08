@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-07T17:09:26.771318+00:00",
-  "updatedAt": "2026-12-07T17:09:26.771318+00:00",
+  "checkedAt": "2026-12-08T16:49:39.493160+00:00",
+  "updatedAt": "2026-12-08T16:49:39.493160+00:00",
   "status": "ok",
   "sources": [
     {
@@ -29,14 +29,14 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "name": "Blick",
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 37
+      "count": 22
     },
     {
       "name": "20 minutes",
@@ -50,23 +50,97 @@
       "language": "fr",
       "url": "https://partner-feeds.20min.ch/rss/20minutes/sports/football",
       "ok": true,
-      "count": 9
+      "count": 7
     },
     {
       "name": "20 Minuten",
       "language": "de",
       "url": "https://partner-feeds.20min.ch/rss/20minuten/sport/fussball",
       "ok": true,
-      "count": 2
+      "count": 3
     }
   ],
   "articles": [
+    {
+      "id": "1329055a0cc670a51823",
+      "title": "«Wenn das GC-Spiel ein Pausenhof wäre, müsste der Lehrer einschreiten»",
+      "excerpt": "John Hilton erlebt im Cup einen Auftritt zum Vergessen. Immer wieder wird er von…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/forza-ueber-den-gc-unsicherheitsfaktor-hilton/93nh86t",
+      "image": "https://ocdn.eu/pulscms-transforms/1/bVdktkuTURBXy8zYzk0MmNiOC1iNTZlLTQ0NjQtYmNjNS0wZWEwMGY0OTRhZTguanBlZ5KTBc0CWM0BO5MJpmNmZDE1OQY/o2k2ox5k7ql.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-08T15:57:41+00:00"
+    },
+    {
+      "id": "cf990e0e8a0454d839e9",
+      "title": "Ref-Cam enthüllt: Shaqiri motzt – Schiri kontert schlagfertig",
+      "excerpt": "Beim Cup-Achtelfinal trug Sandro Schärer eine Ref-Cam. Die beiden Captains, Cédric Zesiger und Xherdan Shaqiri, wurden…",
+      "url": "https://www.20min.ch/video/fcb-cup-drama-gegen-yb-ref-cam-enthuellt-shaqiri-motzt-schiri-kontert-schlagfertig-103681308",
+      "image": "https://image.20min.ch/2026/12/08/9f949d2a-6b80-49fe-9c52-47064bb386fe.png?s=4f2385c50406af428b14d06b84fa5909",
+      "source": "20 Minuten",
+      "language": "de",
+      "publishedAt": "2026-12-08T12:27:44+00:00"
+    },
+    {
+      "id": "785a63c2cfe0577a657f",
+      "title": "Welche Klubs Streber sind – bei wem Alarmstufe Rot herrscht",
+      "excerpt": "Eine brandaktuelle Studie der HSG zeigt, wie stabil die Super-League-Vereine aufgestellt sind. Bei welchen…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/so-stabil-ist-die-super-league-finanziell/z1kxfcm",
+      "image": "https://ocdn.eu/pulscms-transforms/1/8HVktkuTURBXy9kZjA2NTM4My00YmZkLTQxZmEtOGI3NS0yYzI5ODY3NGVkYmEuanBlZ5KTBc0CWM0BO5MJpjQ1Y2NmMgY/ueowiwloeqt.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-08T11:09:16+00:00"
+    },
+    {
+      "id": "11f2e8cf631ffafc8822",
+      "title": "Nachwuchschef verlässt den FC Basel",
+      "excerpt": "Der bisherige Leiter der Nachwuchsakademie, Timo Jankowski, verlässt den FC Basel.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-nachwuchschef-timo-jankowski-verlaesst-den-fc-basel/xd4mzx1",
+      "image": "https://ocdn.eu/pulscms-transforms/1/0QKktkuTURBXy9iNzEzMjBiZS0yOWJmLTQ0YjEtODBjZi1lNzJhN2ViOWQ4N2UuanBlZ5KTBc0CWM0BO5MJpjUxMDlmYwY/6ob21v4pw6w.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-08T11:03:40+00:00"
+    },
+    {
+      "id": "45a309f5a5506766ab7d",
+      "title": "Espen-Sportchef Stilz erklärt den Zigi-Deal",
+      "excerpt": "Weshalb das Tauziehen um Lawrence Ati Zigi (30) länger dauerte als geplant. Warum der Goalie so wichtig ist. Und…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/espen-sportchef-stilz-erklaert-den-zigi-deal/jcj5104",
+      "image": "https://ocdn.eu/pulscms-transforms/1/E74ktkuTURBXy81MWI5NzAzMi03ZDc2LTRjZjUtYTNhNC1iMzM5ZTEyNjcyMzguanBlZ5KTBc0CWM0BO5MJpmM2NjQ5MQY/jnj6fl6bxu.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-07T23:03:10+00:00"
+    },
+    {
+      "id": "54a4d90841fe263dfecd",
+      "title": "Spendensammlung der Fan-Dachverbände",
+      "excerpt": "Für Menschen in Not",
+      "url": "https://www.bscyb.ch/news?nid=17749",
+      "image": "https://bscyb.ch/cgi-bin/news/17749-news-3-20261208113930.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-07T23:00:00+00:00",
+      "dateOnly": true
+    },
+    {
+      "id": "98f02afca7a23056d7d2",
+      "title": "YB - Basel aus Sicht von Sandro Schärer",
+      "excerpt": "Schiedsrichter-Kamera",
+      "url": "https://www.bscyb.ch/news?nid=17750",
+      "image": "https://bscyb.ch/cgi-bin/news/17750-news-3-20261208111054.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-07T23:00:00+00:00",
+      "dateOnly": true
+    },
     {
       "id": "f1b0b94c55a6525b5df1",
       "title": "Boteli gibt nur noch Rätsel auf",
       "excerpt": "Winsley Boteli ist fulminant in die Super-League-Saison gestartet. Mittlerweile liefert der Stürmer aber fast nur noch fragwürdige Auftritte…",
       "url": "https://www.blick.ch/sport/fussball/superleague/fc-sion-winsley-boteli-gibt-nur-noch-raetsel-auf/bvl21hm",
-      "image": "https://ocdn.eu/pulscms-transforms/1/vBsktkuTURBXy82NWIwZWM1Zi03YTJiLTQ4NjktOWEwOC0xYjU3NmZiYjE2YzEuanBlZ5KTBc0CWM0BO5MJpjFhYTc2OAY/661g1p4rqbd.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/AWJktkuTURBXy82NWIwZWM1Zi03YTJiLTQ4NjktOWEwOC0xYjU3NmZiYjE2YzEuanBlZ5KTBc0CWM0BO5MJpmI0YzA0MgY/0qdnpmbyxij9.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-07T14:49:29+00:00"
@@ -86,7 +160,7 @@
       "title": "FCB-Goalie Omlin fällt bis ins neue Jahr aus",
       "excerpt": "Wieder ist es der Oberschenkel: Jonas Omlin fehlt dem FC Basel bis mindestens Ende Jahr.",
       "url": "https://www.blick.ch/sport/fussball/superleague/fcb-goalie-omlin-faellt-bis-ins-neue-jahr-aus/15brh5q",
-      "image": "https://ocdn.eu/pulscms-transforms/1/_ubktkuTURBXy8zODk5MmZmZC03ZGQxLTQyNTEtYTZiZC0xMDJhYjcyMTU5ZjYuanBlZ5KTBc0CWM0BO5MJpmZlNGEyNwY/6tuxa48482f.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/w7LktkuTURBXy8zODk5MmZmZC03ZGQxLTQyNTEtYTZiZC0xMDJhYjcyMTU5ZjYuanBlZ5KTBc0CWM0BO5MJpjBhNzhkNAY/65bkj29xvqj.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-07T11:34:11+00:00"
@@ -1004,82 +1078,6 @@
       "official": true,
       "language": "de",
       "publishedAt": "2026-12-03T06:30:00+00:00"
-    },
-    {
-      "id": "f24fff9c0636250500f6",
-      "title": "«Dann haben wir es nicht verstanden, Profifussballer zu sein»",
-      "excerpt": "Der FC Basel kommt nicht aus dem Loch. Nachdem man hochkant aus dem Cup geflogen…",
-      "url": "https://www.20min.ch/story/fcb-in-der-mega-krise-dann-haben-wir-es-nicht-verstanden-profifussballer-zu-sein-103678134",
-      "image": "https://image.20min.ch/2026/12/03/93f60cfd-6f15-4b0c-af00-b52a21e2059f.jpg?s=5775807859a50a8551021cca752e38f7",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-03T03:38:07+00:00"
-    },
-    {
-      "id": "66338f45c5317d18f2c4",
-      "title": "Das YB-Tor des Monats",
-      "excerpt": "November 2026",
-      "url": "https://www.bscyb.ch/news?nid=17746",
-      "image": "https://bscyb.ch/cgi-bin/news/17746-news-3-20261203165543.jpg",
-      "source": "BSC Young Boys",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-02T23:00:00+00:00",
-      "dateOnly": true
-    },
-    {
-      "id": "de13d4b8e3fb13c5842a",
-      "title": "Im Viertelfinal zu Gast bei Brühl St. Gallen",
-      "excerpt": "Schweizer Cup",
-      "url": "https://www.bscyb.ch/news?nid=17744",
-      "image": "https://bscyb.ch/cgi-bin/news/17744-news-3-20261203124738.jpg",
-      "source": "BSC Young Boys",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-02T23:00:00+00:00",
-      "dateOnly": true
-    },
-    {
-      "id": "7a76e964164fabf11d97",
-      "title": "Meiste Stadionbesuchende der AWSL",
-      "excerpt": "YB Frauen",
-      "url": "https://www.bscyb.ch/news?nid=17745",
-      "image": "https://bscyb.ch/cgi-bin/news/17745-news-3-20261203131553.jpg",
-      "source": "BSC Young Boys",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-02T23:00:00+00:00",
-      "dateOnly": true
-    },
-    {
-      "id": "a175481aa9261ba8ca2d",
-      "title": "Le tirage au sort des quarts est déjà connu",
-      "excerpt": "L'ASF a déjà procédé au tirage au sort des quarts de finale de la Coupe…",
-      "url": "https://www.blick.ch/fr/sport/football/coupe-suisse/le-tirage-au-sort-des-quarts-est-deja-connu/ltqlvv1",
-      "image": "https://ocdn.eu/pulscms-transforms/1/fHtktkuTURBXy9hZjE1M2ExZC05YTdhLTQ3YTctYmRjOS1jMzFlNmQ2YjA2M2YuanBlZ5KTBc0CWM0BO5MJpmY4M2QxOQY/sx5k3xf8a0r.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-02T22:38:46+00:00"
-    },
-    {
-      "id": "e3cf924bea7b214eaf97",
-      "title": "Didier Tholot amer après l’élimination de son FC Sion",
-      "excerpt": "Terrassé par le Stade-Lausanne-Ouchy, le FC Sion quitte cette Coupe de Suisse qu’il aime tant…",
-      "url": "https://www.blick.ch/fr/sport/football/coupe-suisse/football-didier-tholot-amer-apres-lelimination-de-sion-en-coupe/8t8pb1y",
-      "image": "https://ocdn.eu/pulscms-transforms/1/6fyktkuTURBXy80NjUxM2ZkMy05MGYzLTQwYjQtOWE2NS0yMzk2NzI3ZmY1MzEuanBlZ5KTBc0CWM0BO5MJpjE2MWYzOAY/poqlwujrjt.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-02T21:54:43+00:00"
-    },
-    {
-      "id": "377a8e422d7d4945d7a1",
-      "title": "Dalibor Stevanovic: «Pour moi, ce n’est pas un exploit»",
-      "excerpt": "Après son nouvel exploit face à Sion (3-2) ce mercredi, le Stade-Lausanne-Ouchy se prend à…",
-      "url": "https://www.blick.ch/fr/sport/football/coupe-suisse/football-le-slo-reve-dun-nouveau-joli-parcours-en-coupe/t34xkts",
-      "image": "https://ocdn.eu/pulscms-transforms/1/cIqktkuTURBXy82N2M3YTAyMC00ZTM4LTQzN2QtYjQzNC0yYTEwNjQzYjQ5MjUuanBlZ5KTBc0CWM0BO5MJpmUwYTBmYQY/uiurpsousl.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-02T21:18:45+00:00"
     }
   ]
 }
