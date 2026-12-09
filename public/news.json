@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-08T16:49:39.493160+00:00",
-  "updatedAt": "2026-12-08T16:49:39.493160+00:00",
+  "checkedAt": "2026-12-09T19:03:07.107497+00:00",
+  "updatedAt": "2026-12-09T19:03:07.107497+00:00",
   "status": "ok",
   "sources": [
     {
@@ -29,14 +29,14 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 1
     },
     {
       "name": "Blick",
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 22
+      "count": 8
     },
     {
       "name": "20 minutes",
@@ -50,7 +50,7 @@
       "language": "fr",
       "url": "https://partner-feeds.20min.ch/rss/20minutes/sports/football",
       "ok": true,
-      "count": 7
+      "count": 4
     },
     {
       "name": "20 Minuten",
@@ -61,6 +61,100 @@
     }
   ],
   "articles": [
+    {
+      "id": "9d16fa9cb9ed25693636",
+      "title": "Holt YB Dalipi schon im Winter zurück?",
+      "excerpt": "Spätestens auf die neue Saison hin wird Shootingstar Lutfi Dalipi wieder bei YB sein. Doch die Berner…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/lutfi-dalipi-vaduz-hofft-dass-yb-keinen-transfer-coup-landet/33cekxg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/bF2ktkuTURBXy9mNzFkYzlkMC04ZTY1LTQwODMtYmI0Mi01OGNlZTZmNzU4N2MuanBlZ5KTBc0CWM0BO5MJpmRmYTZlMAY/d5wx6nrvd6f.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-09T14:46:46+00:00"
+    },
+    {
+      "id": "31336cd7ea621f832267",
+      "title": "Le Servette FC puni pour les débordements en Coupe de Suisse",
+      "excerpt": "Le club grenat est sanctionné après les évènements survenus lors du match de…",
+      "url": "https://www.blick.ch/fr/sport/football/super_league/football-servette-puni-pour-les-debordements-en-coupe-de-suisse/vydcg87",
+      "image": "https://ocdn.eu/pulscms-transforms/1/rc9ktkuTURBXy83NTU0NDU2MS0yN2E3LTRmMDQtOTc3Yy1mNmQ0Y2ZlMTIxYmEuanBlZ5KTBc0CWM0BO5MJpjdlZWQxYQY/b7bt9rdnieg.jpg",
+      "source": "Blick",
+      "language": "fr",
+      "publishedAt": "2026-12-09T14:22:04+00:00"
+    },
+    {
+      "id": "0fffd48a3f234029187c",
+      "title": "Vaduz verstärkt sich mit finnischem Verteidiger",
+      "excerpt": "Neuer Verteidiger für den FC Vaduz. Der Klub verpflichtet den Finnen Jussi Niska.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/jussi-niska-wechselt-zum-fc-vaduz/s2r66fn",
+      "image": "https://ocdn.eu/pulscms-transforms/1/T5AktkuTURBXy9hZGQ5OTY0ZS1mZDU1LTQ4OTgtYWM2My04ZDE3MzQzYWYwYzcuanBlZ5KTBc0CWM0BO5MJpmNjNzA4NwY/6fu54v4xyk.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-09T13:55:48+00:00"
+    },
+    {
+      "id": "63863331cd41744be885",
+      "title": "L'arbitre privé de Coupe du monde va écrire l'histoire en Suisse",
+      "excerpt": "Privé cet été de Mondial 2026 par les autorités américaines, le Somalien Omar…",
+      "url": "https://www.20min.ch/fr/story/football-l-arbitre-prive-de-coupe-du-monde-va-ecrire-l-histoire-en-suisse-103681954",
+      "image": "https://image.20min.ch/2026/12/09/a8c24f47-469d-41f0-b740-76d3d95e7ee1.jpg?s=45fe22870f2a9380b3859252a1fedc36",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-09T09:01:15+00:00"
+    },
+    {
+      "id": "32d7c105839650ff09a0",
+      "title": "Vaduz recrute un international finlandais - Tickers BSL",
+      "excerpt": "Vous retrouvez ici au fil des jours et des semaines toute l’actualité des transferts (et générale)…",
+      "url": "https://sfl.ch/articles/vaduz-recrute-un-international-finlandais-tickers-bsl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/neuverpflichtung-jussi-niska-webseite-5c9fded192e7b77e06d4790b3b0f5676.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-09T07:00:00+00:00"
+    },
+    {
+      "id": "34b4833e7e50ddd277d9",
+      "title": "Vaduz verpflichtet finnischen Nationalspieler - Aktuelle News aus der BSL",
+      "excerpt": "Hier findest du eine Übersicht über alle News aus der Super League.…",
+      "url": "https://sfl.ch/de/articles/vaduz-verpflichtet-finnischen-nationalspieler-aktuelle-news-aus-der-bsl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/neuverpflichtung-jussi-niska-webseite-5c9fded192e7b77e06d4790b3b0f5676.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-09T06:30:00+00:00"
+    },
+    {
+      "id": "d32fa9c48878ba8b4b46",
+      "title": "Marc Hottiger im Interview",
+      "excerpt": "Youth Base",
+      "url": "https://www.bscyb.ch/news?nid=17752",
+      "image": "https://bscyb.ch/cgi-bin/news/17752-news-3-20261209111450.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-08T23:00:00+00:00",
+      "dateOnly": true
+    },
+    {
+      "id": "6a35b5131e7c985ea6d1",
+      "title": "Somalischer Schiri schreibt bei Thun-Spiel Geschichte",
+      "excerpt": "Nach der verweigerten Einreise zur Weltmeisterschaft übernimmt Omar Artan eine besondere Aufgabe. Nachdem er bereits den europäischen Supercup…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/omar-artan-pfeift-thun-spiel-gegen-gent-und-schreibt-geschichte/qrdrygg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/HDSktkuTURBXy8zZjVmZjg3OC0xMDNlLTRiY2ItOTkyMy0yY2I0NjA2NmVhYTkuanBlZ5KTBc0CWM0BO5MJpjZjMzFjMwY/ghjqhj5i1m.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-08T17:42:19+00:00"
+    },
+    {
+      "id": "85e3a722d1763ef5f41b",
+      "title": "Zerbröseln gerade die Marktwert-Millionen von Juwel Boteli?",
+      "excerpt": "Alles begann auf der Ersatzbank, von der aus Winsley Boteli letzte Saison die Liga rockte. Nun steckt…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/sion-shootingstar-winsley-boteli-geht-zurueck-auf-die-ersatzbank/ne75bd5",
+      "image": "https://ocdn.eu/pulscms-transforms/1/W9NktkuTURBXy85YjNlZDU4Yi0xYjRmLTQ1MWEtODY4OS05NzI5MzYyYzAyMmQuanBlZ5KTBc0CWM0BO5MJpmIzYWQxZgY/z0587wldfo.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-08T17:17:01+00:00"
+    },
     {
       "id": "1329055a0cc670a51823",
       "title": "«Wenn das GC-Spiel ein Pausenhof wäre, müsste der Lehrer einschreiten»",
@@ -86,7 +180,7 @@
       "title": "Welche Klubs Streber sind – bei wem Alarmstufe Rot herrscht",
       "excerpt": "Eine brandaktuelle Studie der HSG zeigt, wie stabil die Super-League-Vereine aufgestellt sind. Bei welchen…",
       "url": "https://www.blick.ch/sport/fussball/superleague/so-stabil-ist-die-super-league-finanziell/z1kxfcm",
-      "image": "https://ocdn.eu/pulscms-transforms/1/8HVktkuTURBXy9kZjA2NTM4My00YmZkLTQxZmEtOGI3NS0yYzI5ODY3NGVkYmEuanBlZ5KTBc0CWM0BO5MJpjQ1Y2NmMgY/ueowiwloeqt.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/Y8GktkuTURBXy9kZjA2NTM4My00YmZkLTQxZmEtOGI3NS0yYzI5ODY3NGVkYmEuanBlZ5KTBc0CWM0BO5MJpmMzZTQ3YQY/f8jpd4u24t.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-08T11:09:16+00:00"
@@ -106,10 +200,10 @@
       "title": "Espen-Sportchef Stilz erklärt den Zigi-Deal",
       "excerpt": "Weshalb das Tauziehen um Lawrence Ati Zigi (30) länger dauerte als geplant. Warum der Goalie so wichtig ist. Und…",
       "url": "https://www.blick.ch/sport/fussball/superleague/espen-sportchef-stilz-erklaert-den-zigi-deal/jcj5104",
-      "image": "https://ocdn.eu/pulscms-transforms/1/E74ktkuTURBXy81MWI5NzAzMi03ZDc2LTRjZjUtYTNhNC1iMzM5ZTEyNjcyMzguanBlZ5KTBc0CWM0BO5MJpmM2NjQ5MQY/jnj6fl6bxu.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/C4pktkuTURBXy81MWI5NzAzMi03ZDc2LTRjZjUtYTNhNC1iMzM5ZTEyNjcyMzguanBlZ5KTBc0CWM0BO5MJpjU2MWFlZAY/y6vefjlhoe8.jpg",
       "source": "Blick",
       "language": "de",
-      "publishedAt": "2026-12-07T23:03:10+00:00"
+      "publishedAt": "2026-12-07T23:03:09+00:00"
     },
     {
       "id": "54a4d90841fe263dfecd",
@@ -983,101 +1077,6 @@
       "source": "Blick",
       "language": "fr",
       "publishedAt": "2026-12-03T15:09:15+00:00"
-    },
-    {
-      "id": "9cf0997f9957a1daa934",
-      "title": "Konkretes Angebot? «Dann müsste man das anschauen»",
-      "excerpt": "FCZ-Trainer Marcel Koller spricht erstmals zu den Gerüchten um eine Anfrage von Al Ahly und eine Rückkehr…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-fcz-koller-erklaert-werben-von-ex-klub-al-ahly/lybrslt",
-      "image": "https://ocdn.eu/pulscms-transforms/1/a9HktkuTURBXy84YjBmNTlhZC01NWM5LTRlYTQtODE2NS1lNzBlYTQ3ZDZmNjUuanBlZ5KTBc0CWM0BO5MJpmMxMGExMQY/bjbeogffyk.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-03T14:41:38+00:00"
-    },
-    {
-      "id": "570f92cea304c8fc981d",
-      "title": "Irina Beller trifft Christian Gross – jemand ruft «Traumpaar»",
-      "excerpt": "Bei der Basler Sternveranstaltung begegnen sich Society-Lady Irina Beller und Trainerlegende Christian Gross. Die beiden…",
-      "url": "https://www.20min.ch/story/irina-beller-und-christian-gross-vertrautes-wiedersehen-in-basel-103677806",
-      "image": "https://image.20min.ch/2026/12/02/69c5bbef-6921-418f-8865-027e32942f4b.png?s=61e086c7aa026fbfc55dc579a85228fc",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-03T13:09:31+00:00"
-    },
-    {
-      "id": "4939a396ef2ad765f4fa",
-      "title": "FCL-Stürmer fällt wochenlang aus",
-      "excerpt": "Nando Toggenburger fehlt dem FC Luzern für mehrere Wochen. Der Stürmer hat sich eine Verletzung am Sprunggelenk zugezogen.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/fcl-stuermer-toggenburger-faellt-wochenlang-aus/2dnyh65",
-      "image": "https://ocdn.eu/pulscms-transforms/1/wa6ktkuTURBXy82NTNlYjk1Ni1jMjNkLTQyM2ItOWMwOS1lMTdlMzlmMDdiZDQuanBlZ5KTBc0CWM0BO5MJpjAyMDdhMAY/znw73y0q75.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-03T12:50:06+00:00"
-    },
-    {
-      "id": "47992be349d685dbd372",
-      "title": "Cup-Dosenöffner hat jetzt Pause – und Grätschen-Opfer Schmidt?",
-      "excerpt": "Das 4:0 von YB gegen Basel wurde nur dadurch getrübt, dass einer im Spital landete: Blutgrätschen-Opfer…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/freude-bei-yb-nach-dem-sieg-gegen-den-fcb-im-cup-achtelfinal/me6tlmc",
-      "image": "https://ocdn.eu/pulscms-transforms/1/HTUktkuTURBXy85ZmI0Y2I1OS1lZDBiLTQyMzgtODY4Ny02ZDg4NDcxM2MzMmYuanBlZ5KTBc0CWM0BO5MJpjkzZmMwMAY/gjiwoknf8qs.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-03T11:51:15+00:00"
-    },
-    {
-      "id": "c192edac9585c7447e36",
-      "title": "La SFL présente le plan des dates pour la saison 2027/28",
-      "excerpt": "La Swiss Football League (SFL) publie le plan des dates pour la saison…",
-      "url": "https://sfl.ch/articles/la-sfl-presente-le-plan-des-dates-pour-la-saison-202728",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1602972.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "fr",
-      "publishedAt": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "id": "7c22ac0551d8460eac39",
-      "title": "Die SFL präsentiert den Datenplan für die Saison 2027/28",
-      "excerpt": "Die Swiss Football League (SFL) veröffentlicht den Datenplan für die Saison 2027/28 mit allen wichtigen…",
-      "url": "https://sfl.ch/de/articles/die-sfl-prasentiert-den-datenplan-fur-die-saison-202728",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1602972.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "id": "3df52ed63125bf02ae3a",
-      "title": "Six à huit semaines d’absence pour Toggenburger - Tickers BSL",
-      "excerpt": "Vous retrouvez ici au fil des jours et des semaines toute l’actualité des transferts…",
-      "url": "https://sfl.ch/articles/six-a-huit-semaines-dabsence-pour-toggenburger-tickers-bsl",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1611165.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "fr",
-      "publishedAt": "2026-12-03T07:00:00+00:00"
-    },
-    {
-      "id": "f69be7312bb3d7f76b79",
-      "title": "Sechs bis acht Wochen Pause für Toggenburger - Aktuelle News aus der BSL",
-      "excerpt": "Hier findest du eine Übersicht über alle News aus der Super…",
-      "url": "https://sfl.ch/de/articles/sechs-bis-acht-wochen-pause-fur-toggenburger-aktuelle-news-aus-der-bsl",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1611165-1.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-03T06:30:00+00:00"
-    },
-    {
-      "id": "67dadbcfee3b4e98614e",
-      "title": "FC Basel muss auf Jonas Omlin verzichten - Aktuelle News aus der BSL",
-      "excerpt": "Hier findest du eine Übersicht über alle News aus der Super…",
-      "url": "https://sfl.ch/de/articles/fc-basel-muss-auf-jonas-omlin-verzichten-aktuelle-news-aus-der-bsl",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1597946-1.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-03T06:30:00+00:00"
     }
   ]
 }
