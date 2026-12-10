@@ -14,5 +14,11 @@
     "api/schedule.js": {
       "maxDuration": 60
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/player-photo",
+      "destination": "/api/scorers?portrait=1"
+    }
+  ]
 }
