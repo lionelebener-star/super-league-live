@@ -5,6 +5,7 @@
  const t=(fr,de)=>window.SLI18n.language==='de'?de:fr,lang=()=>window.SLI18n.language==='de'?'de-CH':'fr-CH';
  const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const token=()=>{if(memoryToken)return memoryToken;try{return localStorage.getItem('sl-pronos-session')||''}catch{return ''}};
+ window.SLGetSessionToken=token;
  async function api(body){const response=await fetch('/api/pronos',{method:body?'POST':'GET',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token()},...(body?{body:JSON.stringify(body)}:{})});const value=await response.json();if(!response.ok)throw Error(value.error||'service_unavailable');return value;}
  const errors={invalid_credentials:()=>t('Prénom ou code incorrect. Le code contient 4 chiffres.','Name oder Code falsch. Der Code besteht aus 4 Ziffern.'),name_used:()=>t('Ce prénom est déjà pris. Ajoute ton initiale.','Dieser Name ist vergeben. Füge einen Initial hinzu.'),too_many_attempts:()=>t('Trop d’essais. Réessaie dans 15 minutes.','Zu viele Versuche. In 15 Minuten erneut versuchen.'),locked:()=>t('Le match a commencé : les pronostics sont verrouillés.','Das Spiel hat begonnen: Tipps sind gesperrt.'),login_required:()=>t('Reconnecte-toi pour enregistrer ton score.','Bitte erneut anmelden, um deinen Tipp zu speichern.')};
  const error=e=>errors[e.message]?.()||t('Service momentanément indisponible. Réessaie plus tard.','Dienst vorübergehend nicht verfügbar. Bitte später erneut versuchen.');
