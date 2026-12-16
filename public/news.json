@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-16T01:18:18.386479+00:00",
-  "updatedAt": "2026-12-16T01:18:18.386479+00:00",
+  "checkedAt": "2026-12-16T16:03:07.997240+00:00",
+  "updatedAt": "2026-12-16T16:03:07.997240+00:00",
   "status": "ok",
   "sources": [
     {
@@ -15,14 +15,14 @@
       "language": "fr",
       "url": "https://sfl.ch/",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "name": "Swiss Football League",
       "language": "de",
       "url": "https://sfl.ch/de",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "name": "Blick",
@@ -36,7 +36,7 @@
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 29
+      "count": 24
     },
     {
       "name": "20 minutes",
@@ -61,6 +61,114 @@
     }
   ],
   "articles": [
+    {
+      "id": "aac46f657de064901012",
+      "title": "Assistenztrainer Cerrone kassiert Sperre",
+      "excerpt": "Das Wortgefecht nach dem Schlusspfiff hat Folgen. Pascal Cerrone hatte am Samstag noch ein Wörtchen mit dem Unparteiischen Fedayi San…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/vaduz-assistent-pascal-cerrone-wird-fuer-vier-spiele-gesperrt/0xcmvcv",
+      "image": "https://ocdn.eu/pulscms-transforms/1/3nektkuTURBXy84NzQ5Y2U4MS0yOGRjLTRjMmEtODc3NS1iZWJiY2ViNWRlOTQuanBlZ5KTBc0CWM0BO5MJpmU1MDUyMwY/ua081qp14a.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-16T14:51:05+00:00"
+    },
+    {
+      "id": "36ffaceea18e5ffe4009",
+      "title": "Super League erhält zwei neue Schiris",
+      "excerpt": "Aufstieg für zwei Westschweizer Unparteiische: Logan Berchier und Zrinko Prskalo pfeifen ab dem 1. Januar 2027 fix in…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/schiris-berchier-und-prskalo-neu-in-super-league/y2mgfgm",
+      "image": "https://ocdn.eu/pulscms-transforms/1/zepktkuTURBXy8zMTRhMGJlNi1iNzUwLTQ1MTItOWQ4Zi05ZmM4Mjk1ZTdjYTQuanBlZ5KTBc0CWM0BO5MJpjE0YjQ2NgY/larqvsz57l.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-16T14:04:58+00:00"
+    },
+    {
+      "id": "6acbdbf403724f3bc702",
+      "title": "Pascal Cerrone privé de banc pour 4 rencontres",
+      "excerpt": "L’entraîneur-assistant du FC Vaduz Pascal Cerrone est sanctionné de 4 matches de suspension pour des propos…",
+      "url": "https://sfl.ch/articles/pascal-cerrone-prive-de-banc-pour-4-rencontres",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1597471.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-16T14:00:00+00:00"
+    },
+    {
+      "id": "8966c40b98b8e10e0e9e",
+      "title": "4 Spielsperren für Pascal Cerrone",
+      "excerpt": "Der Disziplinarrichter im Spielbetriebswesen der Swiss Football League sperrt Pascal Cerrone für 4 Spiele. Der Assistenztrainer des FC Vaduz…",
+      "url": "https://sfl.ch/de/articles/4-spielsperren-fur-pascal-cerrone",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1597471.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-16T14:00:00+00:00"
+    },
+    {
+      "id": "96c505481f19aab9a60d",
+      "title": "Super League ist voller Ackerplätze – nur in zwei Stadien klappts",
+      "excerpt": "Viele Plätze in der Super League zeigen sich aktuell nicht von ihrer besten…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/das-sagen-die-super-league-klubs-ueber-ihre-ackerplaetze/8x0m7zn",
+      "image": "https://ocdn.eu/pulscms-transforms/1/dEZktktTURBXy81NGQ5NjRjZS0yZjkyLTRlOGItYjY0NS0wNzQxNzExMDQ4YzYucG5nkpMFzQJYzQE7kwmmOGEwNDM2Bg/qmfkl5nr6w.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-16T11:15:12+00:00"
+    },
+    {
+      "id": "c8a0762f4b5fcb246369",
+      "title": "Dickenmann fällt rund vier Monate aus - Aktuelle News aus der DCL",
+      "excerpt": "Hier findest du eine Übersicht über alle Neuigkeiten aus der dieci Challenge…",
+      "url": "https://sfl.ch/de/articles/dickenmann-fallt-rund-vier-monate-aus-aktuelle-news-aus-der-dcl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1610571.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-16T11:00:00+00:00"
+    },
+    {
+      "id": "39508183fb9c3b6df9f1",
+      "title": "Torschützenkönig Fassnacht ist das Opfer dieses YB-Kaders",
+      "excerpt": "Mannschaften, die dank breiten Kadern gut funktionieren, aber kaum Verletzte haben, kennen immer auch eine Rückseite der…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/torschuetzenkoenig-fassnacht-ist-opfer-des-breiten-yb-kaders/6f6fd20",
+      "image": "https://ocdn.eu/pulscms-transforms/1/0AaktkuTURBXy8zMTQ0NzIyZi1mMzUwLTQ3MTktODdjOS05NzE0MGU4YjhkNWIuanBlZ5KTBc0CWM0BO5MJpjY0Y2IzOAY/8x8c2w1jkzu.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-16T10:41:51+00:00"
+    },
+    {
+      "id": "c868c181cb951a1d6b69",
+      "title": "Dickenmann absent pour environ quatre mois - Tickers DCL",
+      "excerpt": "Vous retrouverez ici au fil des jours et des semaines toute l’actualité des transferts (et…",
+      "url": "https://sfl.ch/articles/dickenmann-absent-pour-environ-quatre-mois-tickers-dcl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1610571.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-16T10:00:00+00:00"
+    },
+    {
+      "id": "94f1469cebdb0486fa23",
+      "title": "Talk mit fünf Klubvertretern",
+      "excerpt": "«BOX-TO-BOX»",
+      "url": "https://www.bscyb.ch/news?nid=17760",
+      "image": "https://bscyb.ch/cgi-bin/news/17760-news-3-20261216144103.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-15T23:00:00+00:00",
+      "dateOnly": true
+    },
+    {
+      "id": "06b9225cc07b6873992c",
+      "title": "Interview mit Marvin Keller",
+      "excerpt": "Vor Servette - YB",
+      "url": "https://www.bscyb.ch/news?nid=17759",
+      "image": "https://bscyb.ch/cgi-bin/news/17759-news-3-20261216130214.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-15T23:00:00+00:00",
+      "dateOnly": true
+    },
     {
       "id": "a9ad7bcf458644a6becd",
       "title": "Das bedeutet die Kreuzer-Verpflichtung für den FCB",
@@ -974,106 +1082,6 @@
       "source": "Blick",
       "language": "fr",
       "publishedAt": "2026-12-13T08:35:55+00:00"
-    },
-    {
-      "id": "b04ab81bf57c1ac1c62c",
-      "title": "Zwei Totalausfälle, einer ist immerhin genügend",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Noten zu Lausannes 1:5 gegen YB.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-lausanne-noten-gegen-yb-in-der-17-runde/l3b8yzb",
-      "image": "https://ocdn.eu/pulscms-transforms/1/I0rktkuTURBXy84ZWY3NjUwOC00ODVhLTQxNjQtOTM2ZC0zZTVhZGExNzU5MDguanBlZ5KTBc0CWM0BO5MJpmM2ZmMwMQY/6vu9chwatdn.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-13T07:54:17+00:00"
-    },
-    {
-      "id": "4b1d80cada6a5ca9b12f",
-      "title": "Zweimal Bestnote, zweimal nur Durchschnitt",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die YB-Noten zum 5:1 gegen Lausanne",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-yb-noten-gegen-lausanne-in-der-17-runde/hm7w26f",
-      "image": "https://ocdn.eu/pulscms-transforms/1/bLxktkuTURBXy83YjIwMzg1Ni05NzEwLTRhOWMtYmM1ZC0wMmI1YmZkYzRiNDIuanBlZ5KTBc0CWM0BO5MJpjU2NmJiMAY/8almee4vskt.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-13T07:46:54+00:00"
-    },
-    {
-      "id": "a356f3a3e070efe73449",
-      "title": "FCB-Legende Ruedi Zbinden schlägt Alarm",
-      "excerpt": "Im Blick-Interview sagt FCB-Legende Ruedi Zbinden, warum er gekündigt hat. Wovon David Degen keine Ahnung hat. Weshalb er Angst…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/fcb-legende-ruedi-zbinden-schlaegt-alarm/bhykvew",
-      "image": "https://ocdn.eu/pulscms-transforms/1/aiaktkuTURBXy80OGM2MDhkNy1iMGJiLTRjOTYtYjkxNi1jZGFjY2ZlYWRiMWIuanBlZ5KTBc0CWM0BO5MJpmZkYmQ3NQY/eak2ggoarj.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-12T23:10:22+00:00"
-    },
-    {
-      "id": "fe92cd03cdc6a8dba11e",
-      "title": "Le Lausanne-Sport s'incline lourdement à Berne face à YB",
-      "excerpt": "YB s'est largement imposé à domicile face au LS de Ludovic Magnin. Retrouvez les meilleurs…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/le-lausanne-sport-sincline-lourdement-a-berne-face-a-yb/wzb0f6b",
-      "image": "https://ocdn.eu/pulscms-transforms/1/FxoktkuTURBXy82NmMzNWUwYi03N2NkLTRmYjQtYTIwMC1kMWM5YmJmZjE3MzMuanBlZ5KTBc0CWM0BO5MJpmM5YzRiNwY/uhkjelbit6n.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-12T22:56:35+00:00"
-    },
-    {
-      "id": "ee7070ab14295fa26417",
-      "title": "«On ne va pas tout jeter parce qu'on a perdu à YB»",
-      "excerpt": "Pas question de dramatiser la défaite 5-1 à Berne pour Ludovic Magnin…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/on-ne-va-pas-tout-jeter-parce-quon-a-perdu-a-yb/zkyrj2y",
-      "image": "https://ocdn.eu/pulscms-transforms/1/zrxktkuTURBXy9iYWZmMmRkZi04ZTFjLTQ4NDgtOGY4MS01Zjg2MTI2MmRlYTQuanBlZ5KTBc0CWM0BO5MJpmMwODAzYQY/dpaz5smc70u.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-12T22:41:36+00:00"
-    },
-    {
-      "id": "7cf38d6e8e4deca9b400",
-      "title": "Drei Hoppers stechen im Derby heraus",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die GC-Noten zum 2:2 gegen den FC Zürich.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-gc-noten-gegen-den-fcz-in-der-17-runde/kfjdp1k",
-      "image": "https://ocdn.eu/pulscms-transforms/1/vB0ktkuTURBXy80MDZjZWEwYS1iNGIzLTQ0NmQtODA2Yi1lMzA4MTBiMjY5YzkuanBlZ5KTBc0CWM0BO5MJpjBiMTdiYwY/lnbk3y3i2hk.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-12T21:43:54+00:00"
-    },
-    {
-      "id": "6048f483ef055cd8179d",
-      "title": "Dreifacher Essende schiesst YB auf Platz eins",
-      "excerpt": "Samuel Essende und Alvyn Sanches liefern gegen Lausanne sechs Torbeteiligungen. Das YB-Traumduo schraubt die Waadtländer auseinander.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-essende-schiesst-yb-gegen-lausanne-auf-platz-eins/nhjlvp1",
-      "image": "https://ocdn.eu/pulscms-transforms/1/CFWktkuTURBXy82YjViY2RhOC1hYTUxLTQ2MTQtYTFlMS05YmJhMGM4YmM3NTguanBlZ5KTBc0CWM0BO5MJpmJlZTBhNgY/1o30b8uk0w2.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-12T21:26:44+00:00"
-    },
-    {
-      "id": "dfa9b5998f84a8e348dd",
-      "title": "Un samedi de cauchemar pour le LS, à plusieurs niveaux",
-      "excerpt": "Le Lausanne-Sport s'est non seulement incliné 5-1 ce samedi à Wankdorf, mais il a…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/un-samedi-de-cauchemar-pour-le-ls-a-plusieurs-niveaux/5f838zd",
-      "image": "https://ocdn.eu/pulscms-transforms/1/L9aktkuTURBXy8wZDU0NTllYi1lYTlhLTRjYWYtYmM4Zi1iYzEyYTgwM2NjNmMuanBlZ5KTBc0CWM0BO5MJpjc1ZGEzZQY/b9va4zcjw5v.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-12T21:22:45+00:00"
-    },
-    {
-      "id": "b10c402bfdc4254f1123",
-      "title": "Ausser Keeper Huber überzeugt nur ein FCZler",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die FCZ-Noten zum 2:2 gegen GC",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-fcz-noten-gegen-gc-in-der-17-runde/hx02zdl",
-      "image": "https://ocdn.eu/pulscms-transforms/1/OwdktkuTURBXy8xMjkwYzhlNi01YTdhLTRiMDYtODRkNS1jZjJjMzA1Njk4NjUuanBlZ5KTBc0CWM0BO5MJpjk1ZmUxNwY/wduht9as8s9.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-12T20:41:11+00:00"
-    },
-    {
-      "id": "254eed1ba18b46485803",
-      "title": "Mit schwachem Fuss: Dalipi haut den Ball perfekt in den Winkel",
-      "excerpt": "Lutfi Dalipi kann es nicht nur mit seinem linken Fuss. Der ehemalige Schweizer…",
-      "url": "https://www.20min.ch/video/shootingstar-mit-schwachem-fuss-dalipi-haut-den-ball-perfekt-in-den-winkel-103684168",
-      "image": "https://image.20min.ch/2026/12/12/56ec4ea5-97c4-4960-979a-ce96211e3d08.jpg?s=ea377d2463e0ce0c54ec7797dadfab1f",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-12T19:32:20+00:00"
     }
   ]
 }
