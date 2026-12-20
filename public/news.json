@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-19T10:50:36.336983+00:00",
-  "updatedAt": "2026-12-19T10:50:36.336983+00:00",
+  "checkedAt": "2026-12-20T10:54:01.854425+00:00",
+  "updatedAt": "2026-12-20T10:54:01.854425+00:00",
   "status": "ok",
   "sources": [
     {
@@ -29,14 +29,14 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 6
+      "count": 2
     },
     {
       "name": "Blick",
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 24
+      "count": 34
     },
     {
       "name": "20 minutes",
@@ -50,7 +50,7 @@
       "language": "fr",
       "url": "https://partner-feeds.20min.ch/rss/20minutes/sports/football",
       "ok": true,
-      "count": 10
+      "count": 8
     },
     {
       "name": "20 Minuten",
@@ -61,6 +61,282 @@
     }
   ],
   "articles": [
+    {
+      "id": "1da33825b95f38676e6a",
+      "title": "Le LS pas récompensé: «J’ai peur que ces points-là nous manquent à la fin»",
+      "excerpt": "Lausanne finit l'année par un match nul fou face à…",
+      "url": "https://www.blick.ch/fr/sport/football/super_league/le-ls-pas-recompense-jai-peur-que-ces-points-la-nous-manquent-a-la-fin/ktcnvsv",
+      "image": "https://ocdn.eu/pulscms-transforms/1/BA1ktkuTURBXy82OTE2NWY5NS1kY2MxLTQwY2EtYmI5Yi05NDUxZDA5OGUwNzUuanBlZ5KTBc0CWM0BO5MJpjMwZDJjNwY/53zmlbuee5.jpg",
+      "source": "Blick",
+      "language": "fr",
+      "publishedAt": "2026-12-20T09:18:01+00:00"
+    },
+    {
+      "id": "74d237077fccca49fad1",
+      "title": "«Morgen geht mein Flieger – weiss nicht, was passiert»",
+      "excerpt": "Am Ende ein sinnbildliches Jahresende für den FC Basel: Das chaotische Spiel gegen den FC…",
+      "url": "https://www.20min.ch/story/fc-basel-zukunft-von-trainer-slavisa-jokanovic-ist-offen-103688541",
+      "image": "https://image.20min.ch/2026/12/19/3ea82997-e9af-4b0f-83a8-77db14b7c009.png?s=f34559bdf7c7682c124e37c311c4b678",
+      "source": "20 Minuten",
+      "language": "de",
+      "publishedAt": "2026-12-20T09:17:26+00:00"
+    },
+    {
+      "id": "9b8998ceedaeab10d878",
+      "title": "Au Servette FC, «on ne travaille pas bien, on travaille très bien»",
+      "excerpt": "Avant le dernier match de l'année et la réception de Young Boys…",
+      "url": "https://www.blick.ch/fr/sport/football/super_league/football-jocelyn-gourvennec-confiant-avant-servette-young-boys/wvy8hd3",
+      "image": "https://ocdn.eu/pulscms-transforms/1/H-wktkuTURBXy85MDM5OTU3NC0wNjBiLTRmNzctOTFjMi1iNDFlN2Y1NGU5NzYuanBlZ5KTBc0CWM0BO5MJpjdlYzlhZgY/rvxxb569s1.jpg",
+      "source": "Blick",
+      "language": "fr",
+      "publishedAt": "2026-12-20T09:10:41+00:00"
+    },
+    {
+      "id": "5f3564cc43f6112e9489",
+      "title": "«Mein Herz schlug mehr für YB als für Basel»",
+      "excerpt": "Nach verhaltenem Start ist Isaac Schmidt in den letzten Wochen bei YB so richtig durchgestartet…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/isaac-schmidt-erklaert-warum-er-mehr-herz-fuer-yb-als-basel-hat/mx2cq8z",
+      "image": "https://ocdn.eu/pulscms-transforms/1/C7_ktkuTURBXy82MDg4MjFiNi00OGIzLTQxOTItODI0MC1jNzI3M2M2NjZmODYuanBlZ5KTBc0CWM0BO5MJpjRiOWJlZgY/ii963knmy.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-20T09:05:38+00:00"
+    },
+    {
+      "id": "cc60a1064923f544d941",
+      "title": "KRASSniqi sorgt mit verrückten Zahlen für fröhliche GC-Weihnachten",
+      "excerpt": "Was für ein Jahresabschluss: Trotz 1:2-Pausenrückstand gewinnt GC gegen den FC Luzern. Mittendrin steht einmal mehr…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/gc-samuel-krasniqi-dreht-spiel-und-liefert-traum-werte/llty82f",
+      "image": "https://ocdn.eu/pulscms-transforms/1/rgvktkuTURBXy84NzI3Mzc1Yy1mNzNhLTRhM2ItOGIzNy1hNzRhNzE0NDYwNTUuanBlZ5KTBc0CWM0BO5MJpjhhMTAyOQY/wxfapaml2db.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-20T08:04:19+00:00"
+    },
+    {
+      "id": "8cf7637e661c2cbd912a",
+      "title": "Zum Abschluss ist sogar das Wetter gegen FCB-Trainer Jokanovic",
+      "excerpt": "Der Regen sorgt in Basel nicht nur für einen Abbruch des Klassikers, sondern auch für…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/fcb-trainer-jokanovic-zeigt-bei-seinem-abschiedsspiel-verstaendnis/reps65f",
+      "image": "https://ocdn.eu/pulscms-transforms/1/vaXktkuTURBXy9lOTQxYTM2OS1kYWRjLTQ5ZjYtOGZhNS0xN2ZhZWE3OTQ2MTUuanBlZ5KTBc0CWM0BO5MJpjY2MzZmYwY/n6psjdcow5.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T23:13:21+00:00"
+    },
+    {
+      "id": "4e09b8b4fc5d6764e237",
+      "title": "GC-Star erntet dank Assist-Hattrick Bestnote",
+      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Noten zum 3:2-Sieg von GC gegen Luzern.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/gc-noten-zum-32-sieg-gegen-luzern/pm23fry",
+      "image": "https://ocdn.eu/pulscms-transforms/1/-kDktkuTURBXy8zNGIyMWY2NS0xNzg4LTQ0NjktOGFmZi1kMjZlNjVlYmM4NWEuanBlZ5KTBc0CWM0BO5MJpmU0MTk4MgY/ia4ej9038ws.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T22:21:41+00:00"
+    },
+    {
+      "id": "5a889005a3514800d472",
+      "title": "Die halbe Mannschaft ungenügend – einer sticht heraus",
+      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Noten von der 2:3-Niederlage von Luzern gegen GC.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/fcl-noten-zur-23-pleite-gegen-gc/0y0d700",
+      "image": "https://ocdn.eu/pulscms-transforms/1/CD1ktkuTURBXy9hOWQ0MDhlYy0xYTU4LTQwYjktYWFmMC0zOGY3MjJlZTMwOGIuanBlZ5KTBc0CWM0BO5MJpmIxMDk5YgY/5va6kvfmou.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T22:18:07+00:00"
+    },
+    {
+      "id": "fd7a6302c6b60f312307",
+      "title": "Angreifer fällt bei den Waadtländern komplett ab",
+      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Noten vom 2:2 von Lausanne gegen den FCSG.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/lausanne-noten-zum-22-remis-gegen-den-fcsg/qq8x9k8",
+      "image": "https://ocdn.eu/pulscms-transforms/1/_ClktkuTURBXy9mMTdjNWQ3ZC1kZTYzLTRjNjctOTg2YS0zNGMyNTllMmEwZTAuanBlZ5KTBc0CWM0BO5MJpjliOTEwZAY/yuw08tidls.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T22:13:47+00:00"
+    },
+    {
+      "id": "57f394b66e0b93ee17d2",
+      "title": "Vier Ungenügende bei schwachen Espen",
+      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Noten vom 2:2 des FCSG gegen Lausanne.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/fcsg-noten-zum-22-remis-gegen-lausanne/r0sgj76",
+      "image": "https://ocdn.eu/pulscms-transforms/1/tb8ktkuTURBXy81MGEyYWIzMi00ZTM2LTQ5Y2QtYmMwZS1kNWIwMzJmNDAyZmYuanBlZ5KTBc0CWM0BO5MJpmNhNTUwNQY/xumeyuac61n.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T22:12:01+00:00"
+    },
+    {
+      "id": "c1369d0d261ef63f23a3",
+      "title": "Die wichtigsten Antworten zum Regen-Abbruch im Klassiker",
+      "excerpt": "Das gab es in der Super League noch nie: Basel gegen Zürich ist der erste Spielabbruch der…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/klassiker-abbruch-wie-geht-es-weiter-wer-darf-spielen/531gc95",
+      "image": "https://ocdn.eu/pulscms-transforms/1/uBgktkuTURBXy81ZGUzMmI1OS0xMDljLTQxOWItYmZiMS05NDFkNTNlM2E3ZGMuanBlZ5KTBc0CWM0BO5MJpjAyNGMzNQY/qef67k0w54i.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T21:35:26+00:00"
+    },
+    {
+      "id": "6afc1450abec584ec3f9",
+      "title": "Warum pfiff der Schiedsrichter das Spiel überhaupt an?",
+      "excerpt": "Der Klassiker zwischen dem FCB und dem FC Zürich muss wegen Starkregen in Basel abgebrochen werden…",
+      "url": "https://www.20min.ch/story/spielabbruch-in-basel-schon-im-einwaermen-war-es-unmoeglich-normal-fussball-zu-spielen-103688521",
+      "image": "https://image.20min.ch/2026/12/19/0be2822f-b12f-4b56-92ca-4b3a24332884.jpg?s=539a52e08e345e5656dacb1eb701d1d7",
+      "source": "20 Minuten",
+      "language": "de",
+      "publishedAt": "2026-12-19T20:51:57+00:00"
+    },
+    {
+      "id": "d05b53b3e8ac3f23fcbc",
+      "title": "FCB-Herrmann gibt Update zu Trainer Jokanovic",
+      "excerpt": "Wie geht es für Slavisa Jokanovic beim FC Basel weiter? Eine Entscheidung steht noch aus. Der Technische Direktor…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/fcb-herrmann-gibt-ein-update-zu-trainer-jokanovic/t6jnl29",
+      "image": "https://ocdn.eu/pulscms-transforms/1/4hzktkuTURBXy9iZjRlMTE1Zi04ODZmLTQ2MTctOGY1Zi1lMTc4ODM3MjEwNDAuanBlZ5KTBc0CWM0BO5MJpjM4NTU1YQY/bptnp4n3zew.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T20:44:37+00:00"
+    },
+    {
+      "id": "86f390d03e5d720cac79",
+      "title": "«Es war alles angerichtet für ein geiles Spiel!»",
+      "excerpt": "Basel führt im Klassiker mit 1:0 – doch das Spiel fällt ins Wasser. Nach nicht einmal…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/der-fcb-fuehrt-im-klassiker-10-das-spiel-wird-abgebrochen/8qbjemk",
+      "image": "https://ocdn.eu/pulscms-transforms/1/1mOktkuTURBXy81MDM4NDAwMi1lMTM2LTRjMTEtOTEwNy1iN2E2OGU5OGJjYTQuanBlZ5KTBc0CWM0BO5MJpjU2Njk0MgY/n40ygz3pjfh.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T20:43:04+00:00"
+    },
+    {
+      "id": "c93f4307a0ee9f427748",
+      "title": "Le match Bâle-Zurich définitivement arrêté",
+      "excerpt": "La rencontre entre le FC Bâle et le FC Zurich a dû être définitivement interrompue en raison de l’impraticabilité…",
+      "url": "https://sfl.ch/articles/le-match-bale-zurich-definitivement-arrete",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1634696.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-19T20:00:00+00:00"
+    },
+    {
+      "id": "fa12e65590e7ee5f2ec7",
+      "title": "Spiel Basel–Zürich abgebrochen",
+      "excerpt": "Die Partie zwischen dem FC Basel 1893 und dem FC Zürich wurde aufgrund der Unbespielbarkeit des Rasens definitiv abgebrochen und wird…",
+      "url": "https://sfl.ch/de/articles/spiel-baselzurich-abgebrochen",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1634696.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-19T20:00:00+00:00"
+    },
+    {
+      "id": "3dce0fb66e5e73fea51b",
+      "title": "VAR-Wirbel und Platzverweise – Espen lassen Federn",
+      "excerpt": "Lausanne und St. Gallen teilen sich in einer verrückten Partie die Punkte. Im Fokus stehen dabei vor…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/remis-in-wildem-spiel-zwischen-lausanne-und-dem-fcsg/qrebsn4",
+      "image": "https://ocdn.eu/pulscms-transforms/1/0_yktkuTURBXy81NGVmZjhjNi1lM2ZmLTRkZTEtYTJkOC1mNTRmNjNlYzEwMTYuanBlZ5KTBc0CWM0BO5MJpjU4ZmY2MgY/dohqbyn2owj.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T19:00:55+00:00"
+    },
+    {
+      "id": "67e1853753fd463461f5",
+      "title": "Hoppers besiegen Luzern-Fluch dank Pllana-Wahnsinn",
+      "excerpt": "GC gewinnt Spektakel-Spiel gegen Luzern und geht mit einem 3:2-Sieg in die Winterpause. Luzern muss sich definitiv an der…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/die-hoppers-schlagen-luzern-in-einem-spektakel-mit-32/jv3rblt",
+      "image": "https://ocdn.eu/pulscms-transforms/1/f5nktkuTURBXy8zNGIyMWY2NS0xNzg4LTQ0NjktOGFmZi1kMjZlNjVlYmM4NWEuanBlZ5KTBc0CWM0BO5MJpmQ2ZTgxMQY/6ta5pofx1zh.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T19:00:10+00:00"
+    },
+    {
+      "id": "b4b6e0e01b1c2f59add9",
+      "title": "La VAR empêche Lausanne de battre Saint-Gall",
+      "excerpt": "Les Vaudois se sont bien battus, mais n'ont rien pu faire face à la VAR. Lausanne concède…",
+      "url": "https://www.20min.ch/fr/story/football-lausanne-sport-recoit-st-gall-103688372",
+      "image": "https://image.20min.ch/2026/12/19/8078d364-1ff9-4b15-8e18-939f1da12024.jpg?s=b1baf79a1234e496d16d6b90c033d0da",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-19T16:50:53+00:00"
+    },
+    {
+      "id": "3db14d201a11eee9dfe0",
+      "title": "La crise s'aggrave: Aarau et son directeur sportif se séparent",
+      "excerpt": "Après l’entraîneur Brunello Iacopetta, c’est au tour du directeur sportif Elsad Zverotic de quitter…",
+      "url": "https://www.20min.ch/fr/story/challenge-league-la-crise-s-aggrave-aarau-et-son-directeur-sportif-se-separent-103688363",
+      "image": "https://image.20min.ch/2026/12/19/a706e0a5-5d6e-4b96-89d8-3a3b95f01803.jpg?s=39e8eb56abbe099009f2f2cdd1a071af",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-19T16:22:20+00:00"
+    },
+    {
+      "id": "26aa4203b2d524a2c130",
+      "title": "Bientôt un nouveau coach au FC Rapperswil-Jona",
+      "excerpt": "Selcuk Sasivari ne sera plus l’entraîneur du FC Rapperswil-Jona au printemps. Son successeur sera présenté dans les…",
+      "url": "https://sfl.ch/articles/bientot-un-nouveau-coach-au-fc-rapperswil-jona",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1612381.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "id": "d2911ca9f32c1e36bc88",
+      "title": "Bald ein neuer Trainer beim FC Rapperswil-Jona",
+      "excerpt": "Selcuk Sasivari wird den FC Rapperswil-Jona im Frühjahr nicht mehr trainieren. Sein Nachfolger soll in den kommenden…",
+      "url": "https://sfl.ch/de/articles/bald-ein-neuer-trainer-beim-fc-rapperswil-jona",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1612381.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "id": "6c8c95f41a0470f926d5",
+      "title": "Wie die FCB-Stars gegen die Krise kämpfen",
+      "excerpt": "Gegen den FCZ will sich Basel mit einem Sieg in die Winterpause verabschieden. Hilft dabei ein Wechsel…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/fcb-stars-kaempfen-mit-teamevent-gegen-die-krise/0e2b01r",
+      "image": "https://ocdn.eu/pulscms-transforms/1/NevktkuTURBXy85MDQ4ZDEwNy0wMjBiLTQ5MTQtYmM2OS0zODE2YzkwOWRjM2UuanBlZ5KTBc0CWM0BO5MJpmYxMjhkNwY/mjq4bcggwkh.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T11:33:12+00:00"
+    },
+    {
+      "id": "45a8b4bb1a638076d417",
+      "title": "Servette stattet Stammspieler mit neuem Vertrag aus",
+      "excerpt": "Der gemeinsame Weg von Servette und Marco Burch geht weiter.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/marco-burch-neuer-vertrag-bei-servette-bis-2030/hb7nemh",
+      "image": "https://ocdn.eu/pulscms-transforms/1/7ZkktkuTURBXy9hNjZkN2RlNC0xYzU1LTRiOTItYWQ1Ni04Yzg3YjU5NWZmNDkuanBlZ5KTBc0CWM0BO5MJpmU1OTcwZQY/q8vmtrsb9o.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T11:28:36+00:00"
+    },
+    {
+      "id": "4c79e1c2c1f69b04ed53",
+      "title": "«Ich hätte vier Tore machen können»",
+      "excerpt": "Mit einem Hattrick schiesst Samuel Essende die Young Boys im letzten Heimspiel des Jahres zu einem 5:1-Sieg gegen…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-yb-torjaeger-samuel-essende-nach-51-gegen-lausanne/sbx9h84",
+      "image": "https://ocdn.eu/pulscms-transforms/1/KF_ktkuTURBXy84NDVjNTVhYi03YmE1LTRjNDYtYTEyYS0xMzYyNWRjMGI2NTIuanBlZ5KTBc0CWM0BO5MJpjc4ZmVhMwY/tho50u7d99i.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-19T11:20:21+00:00"
+    },
+    {
+      "id": "ae7c76c8bfff440cd2d9",
+      "title": "Le FC Aarau et Zverotic, c’est fini - Tickers DCL",
+      "excerpt": "Vous retrouverez ici au fil des jours et des semaines toute l’actualité des transferts…",
+      "url": "https://sfl.ch/articles/le-fc-aarau-et-zverotic-cest-fini-tickers-dcl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1595943.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-19T10:00:00+00:00"
+    },
+    {
+      "id": "8808ff30f97b0ec4fd3d",
+      "title": "Der FC Aarau und Zverotic trennen sich - Aktuelle News aus der DCL",
+      "excerpt": "Hier findest du eine Übersicht über alle Neuigkeiten aus der dieci…",
+      "url": "https://sfl.ch/de/articles/der-fc-aarau-und-zverotic-trennen-sich-aktuelle-news-aus-der-dcl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1595943.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-19T10:00:00+00:00"
+    },
     {
       "id": "fa1653f7a40bb65e1a09",
       "title": "Reicht die Kraft? Thun sehnt die Winterpause herbei",
@@ -76,7 +352,7 @@
       "title": "Feiert Sanches in Genf seinen Abschied als Wintermeister?",
       "excerpt": "YB will sich mit einem Sieg bei Servette den Titel des Wintermeisters holen, auch wenn das…",
       "url": "https://www.blick.ch/sport/fussball/superleague/yb-inside-steht-in-genf-das-abschiedsspiel-von-alvyn-sanches-an/b9k8sjj",
-      "image": "https://ocdn.eu/pulscms-transforms/1/vHWktkuTURBXy9kY2UzMjI1Yi0wYjZmLTRjZTAtODk2Zi1kNmMwY2NiZGRlNWQuanBlZ5KTBc0CWM0BO5MJpmM3ZDNlNgY/7852qx12yas.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/B3OktkuTURBXy9kY2UzMjI1Yi0wYjZmLTRjZTAtODk2Zi1kNmMwY2NiZGRlNWQuanBlZ5KTBc0CWM0BO5MJpjc1YmJjYgY/gkl8e0vqo2.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-19T09:02:17+00:00"
@@ -108,7 +384,7 @@
       "title": "Wir sind die besten Penaltyschützen Europas",
       "excerpt": "Unsere Liga ist vielleicht nicht die beste der Welt. Einen europäischen Titel hat noch kein Schweizer Klub gewonnen…",
       "url": "https://www.blick.ch/sport/fussball/superleague/nirgendwo-werden-so-viele-penaltys-verwandelt-wie-in-der-schweiz/b3vpdkq",
-      "image": "https://ocdn.eu/pulscms-transforms/1/-zmktkuTURBXy8yMGE5NDZhOS03M2NkLTRjOTAtYTQ1Mi0zNWUyNGZkNzY4NDQuanBlZ5KTBc0CWM0BO5MJpjkzM2ZmYwY/k53cwvi2wyh.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/SeEktkuTURBXy8yMGE5NDZhOS03M2NkLTRjOTAtYTQ1Mi0zNWUyNGZkNzY4NDQuanBlZ5KTBc0CWM0BO5MJpmY2N2VhYQY/lkj2w5l1qt.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-18T18:52:55+00:00"
@@ -128,7 +404,7 @@
       "title": "Plötzlich hat Luzern ein Luxusproblem im Sturm",
       "excerpt": "Hattrick-Held Daniel Mikolajewski ist zurück – und bleibt trotz anderslautender Gerüchte in Luzern. Ob er im letzten…",
       "url": "https://www.blick.ch/sport/fussball/superleague/das-fcl-inside-der-18-sl-runde-luxusproblem-im-sturm/drr4b0b",
-      "image": "https://ocdn.eu/pulscms-transforms/1/Zm6ktkuTURBXy8wZTkyYTQwZS0zMDJlLTRiNjktODBkZS0wZjU3Yzk1YzUzZWMuanBlZ5KTBc0CWM0BO5MJpjA1MTAwYQY/mitkci4ri7p.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/Gy7ktkuTURBXy8wZTkyYTQwZS0zMDJlLTRiNjktODBkZS0wZjU3Yzk1YzUzZWMuanBlZ5KTBc0CWM0BO5MJpjhiZjE1OAY/8ioal3uv70p.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-18T17:41:05+00:00"
@@ -138,7 +414,7 @@
       "title": "Weckt Görtlers Wut-Interview die Espen auf?",
       "excerpt": "Nach der 1:2-Pleite gegen Vaduz spricht Lukas Görtler Tacheles. Ob die Worte gegen Lausanne wirken werden und wer…",
       "url": "https://www.blick.ch/sport/fussball/superleague/weckt-goertlers-wut-interview-die-espen-auf/cvzr68c",
-      "image": "https://ocdn.eu/pulscms-transforms/1/HqCktkuTURBXy9lZGUxZGY2OS01MGVlLTQ0NmEtOTNjMS05OTQ1ZmNiN2JmMzAuanBlZ5KTBc0CWM0BO5MJpjk4ZTQ1YgY/0h6nsf5nm5yf.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/LcZktkuTURBXy9lZGUxZGY2OS01MGVlLTQ0NmEtOTNjMS05OTQ1ZmNiN2JmMzAuanBlZ5KTBc0CWM0BO5MJpmU2NjNmMgY/uo3h1z1uqdk.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-18T17:38:01+00:00"
@@ -148,7 +424,7 @@
       "title": "FCZ-Koller blickt auf seine schwierige FCB-Zeit zurück",
       "excerpt": "Marcel Koller weiss, was es bedeutet, beim Chaos-Klub FCB Trainer zu sein. Was er aus dieser Zeit…",
       "url": "https://www.blick.ch/sport/fussball/superleague/koller-blickt-auf-seine-schwierige-fcb-zeit-zurueck/88fg0wy",
-      "image": "https://ocdn.eu/pulscms-transforms/1/7EtktkuTURBXy9lZjE5YzhlZS1hNTQ0LTQ2NTctYmYxMS1lMTdmOTZjNWMyMmMuanBlZ5KTBc0CWM0BO5MJpjEzMjllMgY/oo90l1b0a4l.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/taZktkuTURBXy9lZjE5YzhlZS1hNTQ0LTQ2NTctYmYxMS1lMTdmOTZjNWMyMmMuanBlZ5KTBc0CWM0BO5MJpmJjZDFjOQY/9rg88j4nm9.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-18T17:35:40+00:00"
@@ -198,7 +474,7 @@
       "title": "Diese Super-League-Spieler trotzen der Kälte",
       "excerpt": "Während die Fans auf den Rängen dick eingepackt sind, verzichten einige Super-League-Spieler selbst bei Temperaturen rund um den Gefrierpunkt…",
       "url": "https://www.blick.ch/sport/fussball/superleague/diese-super-league-spieler-trotzen-der-kaelte/lxlkzzl",
-      "image": "https://ocdn.eu/pulscms-transforms/1/yLbktkuTURBXy9hYzY3MjA0Yy05ZDZmLTQyOTktYWM5Ny02ZGU4YWRjNjUzZTYuanBlZ5KTBc0CWM0BO5MJpjM5YmJjMgY/19colj1o0dz.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/-wDktkuTURBXy9hYzY3MjA0Yy05ZDZmLTQyOTktYWM5Ny02ZGU4YWRjNjUzZTYuanBlZ5KTBc0CWM0BO5MJpjcxOTg5MgY/y1npmxx9jz.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-18T15:02:59+00:00"
@@ -822,282 +1098,6 @@
       "source": "Blick",
       "language": "fr",
       "publishedAt": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "id": "9324bfe7cf1c7b74f2f0",
-      "title": "Holt der FCB den «Fussballgott» als neuen Sportchef?",
-      "excerpt": "Während alle über den neuen Trainer spekulieren, soll der FC Basel laut Blick-Infos Gespräche mit Klub-Ikone…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/fc-basel-verhandlungen-mit-oliver-kreuzer-ueber-sportchef-job/nsex182",
-      "image": "https://ocdn.eu/pulscms-transforms/1/DGYktkuTURBXy9iNDA0MWNjYy01ZmM0LTRkMmQtYjEzZC1jYzJkNjMxNDIzMGMuanBlZ5KTBc0CWM0BO5MJpmRhODYxZgY/z7ek56h9rpb.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-15T10:34:46+00:00"
-    },
-    {
-      "id": "5adb11a2b5206a66285e",
-      "title": "Wen sich die Blick-Leser als neuen FCB-Coach wünschen",
-      "excerpt": "Noch ist Trainer Slavisa Jokanovic beim FCB im Amt, doch die Suche nach einem Nachfolger ist…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-blick-leser-wuenschen-sich-fink-als-neuen-fcb-coach/nbvzpg4",
-      "image": "https://ocdn.eu/pulscms-transforms/1/OkFktktTURBXy9mN2IzM2Q4NC00YzMyLTQ5NjMtOGQxNy0xMDhkN2IyYzcyNDIucG5nkpMFzQJYzQE7kwmmNmQ2MzgxBg/m2kbrb7fpi.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-15T10:10:49+00:00"
-    },
-    {
-      "id": "7545d5d4e64f20ed1f74",
-      "title": "Der FCB hat einen neuen Nachwuchs-Chef",
-      "excerpt": "Marco Walker übernimmt ad interim die Leitung der Nachwuchsabteilung des FC Basel. Bisher war er Head of Performance…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/marco-walker-nach-jankowski-abgang-ad-interim-fcb-nachwuchschef/3tx5wve",
-      "image": "https://ocdn.eu/pulscms-transforms/1/MEKktkuTURBXy9lOWQ4NWUzNC1jZWQyLTQzMTgtYjI3OC1jY2VjNzA4ZWJlMDguanBlZ5KTBc0CWM0BO5MJpjk5ZGVkNAY/wvggljhofb.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-15T09:44:21+00:00"
-    },
-    {
-      "id": "72b761accf7a44cfb151",
-      "title": "FCB-Coach vor dem Rausschmiss – es gibt einen heissen Kandidaten",
-      "excerpt": "Nach acht Ligaspielen ohne Sieg droht Slavisa Jokanovic beim FC Basel das Aus. Die…",
-      "url": "https://www.20min.ch/story/fc-basel-im-elend-fcb-coach-vor-dem-rausschmiss-es-gibt-einen-heissen-kandidaten-103685554",
-      "image": "https://image.20min.ch/2026/12/14/4ebe7778-04fd-40db-b14b-218728e958ff.jpg?s=c28cff3550d42319facfa15744f7fe09",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-15T07:46:51+00:00"
-    },
-    {
-      "id": "7bf110845ac6f31d7656",
-      "title": "YB-Knipser gewinnt Kopf-an-Kopf-Rennen gegen FCL-Stürmer",
-      "excerpt": "Samuel Essende wurde von der Blick-Community zum Spieler der 17. Super-League-Runde gekürt. Der YB-Stürmer lässt FCL-Doppelpacker Lars Villiger in…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/spieler-der-17-runde-essende-gewinnt-duell-mit-villiger/et5h312",
-      "image": "https://ocdn.eu/pulscms-transforms/1/0SLktkuTURBXy9jOGI0OGQwOS1kZmRlLTQyNWQtYTljNC01YzFmY2U4YTFlYmMuanBlZ5KTBc0CWM0BO5MJpmQ3NTNjYgY/ckomo9qc0wp.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-15T07:44:16+00:00"
-    },
-    {
-      "id": "b7634cdc31a08eda1d4f",
-      "title": "Un ancien capitaine de retour au FC Bâle - Tickers BSL",
-      "excerpt": "Vous retrouvez ici au fil des jours et des semaines toute l’actualité des…",
-      "url": "https://sfl.ch/articles/un-ancien-capitaine-de-retour-au-fc-bale-tickers-bsl",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_421462.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "fr",
-      "publishedAt": "2026-12-15T07:00:00+00:00"
-    },
-    {
-      "id": "c967bddde9fa043a892e",
-      "title": "Wann dreht Ex-Präsidentin Oeri dem FCB den Geldhahn zu?",
-      "excerpt": "Für Gigi Oeri heisst das Problem beim FC Basel nicht David Degen. Die Ex-Präsidentin erklärt…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/wann-dreht-ex-praesidentin-oeri-dem-fc-basel-den-geldhahn-zu/bg7h29k",
-      "image": "https://ocdn.eu/pulscms-transforms/1/WeEktkuTURBXy9iY2M5YTNkOC02N2E2LTQ0NmMtYTUzNi05Zjc3NWI2NDNjNGIuanBlZ5KTBc0CWM0BO5MJpjc5Mjk1NwY/mzei7ajqbwq.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-15T06:51:36+00:00"
-    },
-    {
-      "id": "223d028cfe6c5f83ac6f",
-      "title": "«Hat Chance in Nati verdient»: Lugano-Zauberfuss bald bei Yakin?",
-      "excerpt": "Gegen seinen Jugendverein FC Thun steuert Daniel Dos Santos einen Assist zum 2:1-Sieg des FC…",
-      "url": "https://www.20min.ch/story/daniel-dos-santos-hat-chance-in-nati-verdient-lugano-zauberfuss-bald-bei-yakin-103685032",
-      "image": "https://image.20min.ch/2026/12/13/be81c1b4-f5fe-4e25-8968-da2de16b3297.jpg?s=d9aef3ca780f5720d4d8d08f7e779494",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-15T06:30:27+00:00"
-    },
-    {
-      "id": "b79d766a1a298f624bd3",
-      "title": "Ehemaliger FCB-Captain kehrt nach Basel zurück - Aktuelle News aus der BSL",
-      "excerpt": "Hier findest du eine Übersicht über alle News aus der Super League.…",
-      "url": "https://sfl.ch/de/articles/ehemaliger-fcb-captain-kehrt-nach-basel-zuruck-aktuelle-news-aus-der-bsl",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/neuverpflichtung-jussi-niska-webseite-5c9fded192e7b77e06d4790b3b0f5676.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-15T06:30:00+00:00"
-    },
-    {
-      "id": "243269efbbdf8bc4f26f",
-      "title": "Das sind die fünf erfolglosesten FCB-Trainer seit 2000",
-      "excerpt": "Der Wechsel zu Slavisa Jokanovic hat sich für den FCB nicht gelohnt. Im Gegenteil: In der…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/von-abascal-bis-jokanovic-die-erfolglosesten-fcb-trainer/qnj99qw",
-      "image": "https://ocdn.eu/pulscms-transforms/1/8PqktkuTURBXy9iY2VkNmRhNi05OGQ1LTQ5NTYtYjViMi0yNDQ1ZWZhNmQ2MGIuanBlZ5KTBc0CWM0BO5MJpjA4NzE1MgY/ns44lc3i5qq.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T23:02:03+00:00"
-    },
-    {
-      "id": "a289c3a6a0e227fa742b",
-      "title": "Jetzt muss Degen durchgreifen!",
-      "excerpt": "Beim FC Basel darf man keine falsche Angst vor grosszügigen Korrekturen im Winter haben. David Degen muss jetzt auf allen…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/fc-basel-degen-muss-durchgreifen-trainerwechsel-reicht-nicht/yhn4cne",
-      "image": "https://ocdn.eu/pulscms-transforms/1/hDGktkuTURBXy8zZTEzMWE4Mi0yYWNhLTQ0ZmEtODc2ZS02YWRkMzI2ZmM0NjguanBlZ5KTBc0CWM0BO5MJpjU4MWM1ZAY/3x8flpyy4yv.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T23:02:03+00:00"
-    },
-    {
-      "id": "5e38fa1a3a080b7680e7",
-      "title": "Unterwegs mit Giulia Schlup",
-      "excerpt": "YB-Viertustung",
-      "url": "https://www.bscyb.ch/news?nid=17758",
-      "image": "https://bscyb.ch/cgi-bin/news/17758-news-3-20261214141954.jpg",
-      "source": "BSC Young Boys",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-14T23:00:00+00:00",
-      "dateOnly": true
-    },
-    {
-      "id": "00a4d84abf424cdec0d7",
-      "title": "Später Sieg für die YB Old Stars",
-      "excerpt": "Fédéral-Cup",
-      "url": "https://www.bscyb.ch/news?nid=17762",
-      "image": "https://bscyb.ch/cgi-bin/news/17762-news-3-20261217111700.jpg",
-      "source": "BSC Young Boys",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-14T23:00:00+00:00",
-      "dateOnly": true
-    },
-    {
-      "id": "855afbd84d3a98a2af52",
-      "title": "So gross ist das FCZ-Millionenloch dieses Jahr",
-      "excerpt": "Ancillo und Heliane Canepa müssen beim FC Zürich erneut ein Millionenloch stopfen. Im neusten Geschäftsjahr ist dieses…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-canepas-schiessen-dem-fcz-87-millionen-ein/6b1b1rp",
-      "image": "https://ocdn.eu/pulscms-transforms/1/6qMktkuTURBXy81NzIyZjE5Ny04ZWIxLTQ5MzgtOTFhZi0wZTkxMDhmMjNiOGUuanBlZ5KTBc0CWM0BO5MJpjM4ZGMzMwY/fltiqfimbge.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T20:41:16+00:00"
-    },
-    {
-      "id": "9b296ee111403cc9d127",
-      "title": "Der FC Basel steht am Abgrund – jetzt spricht Gigi Oeri",
-      "excerpt": "Gigi Oeri leidet mit dem kriselnden FC Basel. Die Ehrenpräsidentin nimmt David Degen…",
-      "url": "https://www.20min.ch/story/ehrenpraesidentin-der-fc-basel-steht-am-abgrund-jetzt-spricht-gigi-oeri-103685522",
-      "image": "https://image.20min.ch/2026/12/14/5f07f2ca-a256-4640-80e7-52aa61972182.jpg?s=75820c08d7c2db72945440618ddd2d4a",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-14T18:46:12+00:00"
-    },
-    {
-      "id": "1aa23cdbeeb35d232711",
-      "title": "Der FC Basel steht am Abgrund – jetzt spricht Gigi Oeri",
-      "excerpt": "Gigi Oeri leidet mit dem kriselnden FC Basel. Die Ehrenpräsidentin nimmt David Degen…",
-      "url": "https://www.20min.ch/story/gigi-oeri-zur-fc-basel-krise-das-problem-ist-nicht-david-degen-103685522",
-      "image": "https://image.20min.ch/2026/12/14/5f07f2ca-a256-4640-80e7-52aa61972182.jpg?s=75820c08d7c2db72945440618ddd2d4a",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-14T18:46:12+00:00"
-    },
-    {
-      "id": "6ba4cd0e1d58f4e07e1e",
-      "title": "Winsley Boteli et Rilind Nivokazi, concurrents et coéquipiers au FC Sion",
-      "excerpt": "Dimanche, Rilind Nivokazi a marqué face à Bâle, avant de céder sa place…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/football-winsley-boteli-et-rilind-nivokazi-concurrents-et-coequipiers-au-fc-sion/k09st2r",
-      "image": "https://ocdn.eu/pulscms-transforms/1/r7jktkuTURBXy8wYjIyOTZjYS00NTg3LTQxZmYtYTliMi1hZjIzNTllMmRlMGQuanBlZ5KTBc0CWM0BO5MJpjk5Mjc4MwY/unrzswu9lyk.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-14T18:25:45+00:00"
-    },
-    {
-      "id": "900c660020fa9a5016aa",
-      "title": "Wurden die zwei GC-Fans sogar im Stadion festgenommen?",
-      "excerpt": "Rund um das Zürcher Derby kam es zu massiven Ausschreitungen zwischen GC-Fans und der Polizei. Die…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/polizei-erklaert-krawalle-ums-zuercher-derby-2-gc-fans-verhaftet/g1by118",
-      "image": "https://ocdn.eu/pulscms-transforms/1/k4DktktTURBXy9mZmVhYzFjNi02NzU1LTQyOWMtOTE3NC1iMGFjMjVhYjQxYjkucG5nkpMFzQJYzQE7kwmmNzJhNGE1Bg/xtbwtrmgfc.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T17:54:34+00:00"
-    },
-    {
-      "id": "3d33e3da2251d684ae02",
-      "title": "«Problem hat sicher auch mit der Sprache zu tun …»",
-      "excerpt": "FCB-Trainer Jokanovic könnte bald wieder weg vom Fenster sein. Auch unter ihm kassiert das…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/verlustserie-koennte-erneut-einem-fcb-trainer-den-job-kosten/vykyz0r",
-      "image": "https://ocdn.eu/pulscms-transforms/1/QqLktkuTURBXy8zZmVjMGJjNy03ZDQzLTQ3YjctYTdhZS0wZjE2YmQ2MzFkY2YuanBlZ5KTBc0CWM0BO5MJpjYxODEwNwY/l0a8vkvvbhi.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T17:46:07+00:00"
-    },
-    {
-      "id": "1f31b1c72c7bc44d52aa",
-      "title": "Samuel Essende écrase la Super League de son réalisme",
-      "excerpt": "Le colosse franco-congolais de bientôt 29 ans est irrésistible cette saison. L'ex du PSG a…",
-      "url": "https://www.20min.ch/fr/story/football-samuel-essende-ecrase-la-super-league-de-son-realisme-103684997",
-      "image": "https://image.20min.ch/2026/12/13/f3100a7c-3b3c-404c-8bdb-ea9d4a8616d4.jpg?s=69386b86dd495b995bf42d7fd8948dc8",
-      "source": "20 minutes",
-      "language": "fr",
-      "publishedAt": "2026-12-14T17:39:46+00:00"
-    },
-    {
-      "id": "48267bc51d0bc83f66fc",
-      "title": "Luzern-Fans feiern Villigers grosse Auferstehung",
-      "excerpt": "Plötzlich ist Lars Villiger total aussen vor: Nicht einfach Ersatz. Tribüne! Dann fliegt sein Kontrahent Daniel Mikolajewski vom Platz…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/lars-villiger-vom-tribuenenhocker-zum-matchwinner-fuer-luzern/0r72fqz",
-      "image": "https://ocdn.eu/pulscms-transforms/1/l1_ktkuTURBXy9hN2U0NzUxNS0xODI3LTQxNjktODRjZi1hMWJhOGI0ZWUzY2YuanBlZ5KTBc0CWM0BO5MJpmIzYWFmOAY/4jeek2jg2lg.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T16:52:47+00:00"
-    },
-    {
-      "id": "07d7936728444d232baf",
-      "title": "Portmann verteilt Sonderlob für Villiger",
-      "excerpt": "Lars Villiger: zwei Tore, ein Assist. Der Junge hat seine Chance in der Abwesenheit des gesperrten Daniel Mikolajewski so…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/portmann-verteilt-sonderlob-fuer-villiger/tdk7rwt",
-      "image": "https://ocdn.eu/pulscms-transforms/1/AXpktkuTURBXy9lMjQ3YWQ4Ni01OWJiLTQ3YzktYWMzYi03MTkzNmQ4YjAyYzEuanBlZ5KTBc0CWM0BO5MJpjEwOGI3YgY/pwzy2a87n9j.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T16:52:44+00:00"
-    },
-    {
-      "id": "702aa2354edd24fbae9b",
-      "title": "Des anciens coaches du LS, de Sion et de Servette dans le viseur du FC Bâle",
-      "excerpt": "Slavisa Jokanovic devrait quitter le FC Bâle durant…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/des-anciens-coaches-du-ls-de-sion-et-de-servette-dans-le-viseur-du-fc-bale/g2x3nlq",
-      "image": "https://ocdn.eu/pulscms-transforms/1/_Q_ktkuTURBXy84ZTkxNWE0Ni05YWM3LTQ0NzItODIxZC1jZjEzNTdjN2M3Y2IuanBlZ5KTBc0CWM0BO5MJpjAzNWRlYwY/utojm9e9g9p.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-14T16:49:27+00:00"
-    },
-    {
-      "id": "109a900f10c73b73e07b",
-      "title": "Slavisa Jokanovic connaîtra-t-il le même sort que Ludovic Magnin à Bâle?",
-      "excerpt": "Slavisa Jokanovic devrait perdre son poste d'entraîneur du FC Bâle durant la trêve…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/football-slavisa-jokanovic-deja-menace-de-licenciement-a-bale/st8lzkr",
-      "image": "https://ocdn.eu/pulscms-transforms/1/XhnktkuTURBXy8xNzg5NDNkYi1hZjI1LTQwNzItOTUyNy02ZTVmZDBhMjQ0ZmYuanBlZ5KTBc0CWM0BO5MJpjU1ZGU0MAY/z2ef63flkdc.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-14T16:36:55+00:00"
-    },
-    {
-      "id": "830a5884f398fb45732a",
-      "title": "FCB-Stars üben sich vor Klassiker in Durchhalteparolen",
-      "excerpt": "Den FC Basel trennt nur noch ein Punkt vom Barrageplatz. Die FCB-Spieler Xherdan Shaqiri, Becir Omeragic und…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/fcb-stars-ueben-sich-vor-klassiker-in-durchhalteparolen/v5hr2c6",
-      "image": "https://ocdn.eu/pulscms-transforms/1/iEFktkuTURBXy80ZDI2OTM3OS0zMDRjLTQyNDktODZjMi00YTFiZWRmZWM1OTYuanBlZ5KTBc0CWM0BO5MJpjE5MTBjYwY/f22w3bvceuh.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T16:33:22+00:00"
-    },
-    {
-      "id": "51897ea34c3b22a94e24",
-      "title": "Zwei Ex-FCB-Trainer sind Favorit auf Jokanovic-Nachfolge",
-      "excerpt": "Der FCB dürfte sich in der Winterpause von Slavisa Jokanovic trennen. Dafür spricht auch, dass die Suche nach…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/fc-basel-ex-fcb-trainer-sind-favorit-auf-jokanovic-nachfolge/qrtp0gm",
-      "image": "https://ocdn.eu/pulscms-transforms/1/5RTktkuTURBXy84ZTkxNWE0Ni05YWM3LTQ0NzItODIxZC1jZjEzNTdjN2M3Y2IuanBlZ5KTBc0CWM0BO5MJpjRiNGUyYQY/m6e2sp2qwz.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T16:07:11+00:00"
-    },
-    {
-      "id": "5f89a2d0426fbcd503c3",
-      "title": "«Peter Zeidler würde zu Fuss nach Basel laufen»",
-      "excerpt": "Slavisa Jokanovic wird seinen Job an der Seitenlinie bei Basel in der Winterpause wohl verlieren. Im…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/forza-dieses-trainerprofil-sucht-der-fc-basel/gmzm0s2",
-      "image": "https://ocdn.eu/pulscms-transforms/1/bLlktktTURBXy9hMjQ1MWMzYi1lZTA1LTRhNzktOTkxMy0xOTViYzA3YTE3NGQucG5nkpMFzQJYzQE7kwmmMGZjZWYwBg/hahyw94pat.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-14T16:06:34+00:00"
     }
   ]
 }
