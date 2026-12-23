@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-22T12:46:26.677928+00:00",
-  "updatedAt": "2026-12-22T12:46:26.677928+00:00",
+  "checkedAt": "2026-12-23T12:24:56.075104+00:00",
+  "updatedAt": "2026-12-23T12:24:56.075104+00:00",
   "status": "ok",
   "sources": [
     {
@@ -29,14 +29,14 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 15
+      "count": 3
     },
     {
       "name": "Blick",
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 25
+      "count": 11
     },
     {
       "name": "20 minutes",
@@ -50,7 +50,7 @@
       "language": "fr",
       "url": "https://partner-feeds.20min.ch/rss/20minutes/sports/football",
       "ok": true,
-      "count": 8
+      "count": 10
     },
     {
       "name": "20 Minuten",
@@ -62,11 +62,81 @@
   ],
   "articles": [
     {
+      "id": "7b4d9c01310cbcb0e273",
+      "title": "La toubib de Xhaka se ferait payer pour des arrêts de travail",
+      "excerpt": "La docteure qui avait procuré un faux certificat Covid à Granit Xhaka…",
+      "url": "https://www.20min.ch/fr/story/lucerne-la-toubib-de-xhaka-se-ferait-payer-pour-des-arrets-de-travail-103690813",
+      "image": "https://image.20min.ch/2026/12/23/98c0feac-f339-4280-8942-f2a202ed0c37.jpg?s=e3f023729f05e6aa57e04f6519df4e3b",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-23T12:03:23+00:00"
+    },
+    {
+      "id": "b77433eb1284dbd1dbb7",
+      "title": "La revanche de Gattuso, (enfin) au sommet avec la Lazio",
+      "excerpt": "Quelques mois après le fiasco de l’Italie en barrages du Mondial 2026, l'ancien entraîneur…",
+      "url": "https://www.blick.ch/fr/sport/football/football-la-revanche-de-gattuso-enfin-au-sommet-avec-la-lazio/t937550",
+      "image": "https://ocdn.eu/pulscms-transforms/1/yQkktkuTURBXy9lNDkzMTkxMi1mMzdkLTQ1NjAtODc2ZS0zYzlmMzFlNWZiMzUuanBlZ5KTBc0CWM0BO5MJpmExZmI3YwY/4qm0entsk39.jpg",
+      "source": "Blick",
+      "language": "fr",
+      "publishedAt": "2026-12-23T09:36:41+00:00"
+    },
+    {
+      "id": "aeabf095eb4a0577de64",
+      "title": "La Super League régale, même si on n'y joue pas forcément bien",
+      "excerpt": "Des buts à la pelle, deux leaders à 43 points et un…",
+      "url": "https://www.20min.ch/fr/story/football-la-super-league-regale-meme-si-on-n-y-joue-pas-forcement-bien-103689892",
+      "image": "https://image.20min.ch/2026/12/21/afc46dca-e6a5-4969-b9be-4b1cf03c37bb.jpg?s=4bba01a468647cf0c7e01ce9e595322c",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-23T09:31:22+00:00"
+    },
+    {
+      "id": "2dfbfb64918f70324ba2",
+      "title": "Un ex-coach du FC Sion s'offre un trophée prestigieux en Italie",
+      "excerpt": "Surprenant leader du championnat italien, la Lazio de Gennaro Gattuso a remporté la…",
+      "url": "https://www.20min.ch/fr/story/football-un-ex-coach-du-fc-sion-s-offre-un-trophee-prestigieux-en-italie-103690643",
+      "image": "https://image.20min.ch/2026/12/23/3b5ed569-2ff8-41a6-ae95-eff34f71147c.jpg?s=958b1bea9ebe3006f4f3a05cd09f86c1",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-23T05:50:40+00:00"
+    },
+    {
+      "id": "b3b0cd1604d058f9eacc",
+      "title": "In 12 Monaten von Europa auf den Barrageplatz",
+      "excerpt": "Die Jahresbilanz des FC Basel fällt vernichtend aus: drei verschiedene Trainer, zahlreiche Nebenschauplätze und das erstmalige…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/fc-basel-in-12-monaten-von-europa-auf-den-barrageplatz/ln606z7",
+      "image": "https://ocdn.eu/pulscms-transforms/1/M-yktktTURBXy84OTdlOWZlYy0wNDkxLTQzZjYtYmMwZC02MjkyNDVlMDI1Y2IucG5nkpMFzQJYzQE7kwmmOWI2NzRiBg/wxxvz7uk7od.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-22T22:49:35+00:00"
+    },
+    {
+      "id": "68cbf69f059995fc9bd1",
+      "title": "Winti-Stürmer Beyer vor Rückkehr ins Ländle",
+      "excerpt": "Im Frühling ballerte Brian Beyer den FC Vaduz mit zwölf Rückrundentoren in die Super League. Nun steht der…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/winti-stuermer-brian-beyer-vor-rueckkehr-ins-laendle/d6l8xmv",
+      "image": "https://ocdn.eu/pulscms-transforms/1/Bn_ktkuTURBXy8xYmEyNTFiYi04MWJkLTQ1ODAtOTk3MC00NWViNzdhOTRhZGIuanBlZ5KTBc0CWM0BO5MJpjBhYmJiYwY/k8ygzntgtxg.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-22T19:55:15+00:00"
+    },
+    {
+      "id": "82d551695b6c94279737",
+      "title": "Wechselt FCB-Technikdirektor Herrmann in die Bundesliga?",
+      "excerpt": "Verliert der FC Basel seinen Technischen Direktor? Andreas Herrmann steht vor dem Absprung ins Ausland.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/wechselt-fcb-technikdirektor-herrmann-in-die-bundesliga/q311vgd",
+      "image": "https://ocdn.eu/pulscms-transforms/1/vQfktkuTURBXy8yNmI4NzdhYS02MzUzLTQ2YjktODZkMC1hMzg1ZDNiNjIyNWUuanBlZ5KTBc0CWM0BO5MJpjlkYWZmZAY/qjkbwpj463a.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-22T15:26:50+00:00"
+    },
+    {
       "id": "509eb512b01d69e40f15",
       "title": "Warum der FC Thun jetzt auf Bratwürste setzt",
       "excerpt": "Der FC Thun steckt einmal mehr in finanziellen Schwierigkeiten. Warum der Meister einen Geldgeber geheim hielt…",
       "url": "https://www.blick.ch/sport/fussball/superleague/fc-thun-bratwuerste-sollen-aus-der-finanzmisere-helfen/zh1sxpr",
-      "image": "https://ocdn.eu/pulscms-transforms/1/uxYktkuTURBXy83YTI0OWM5Ny1hN2E2LTRjMGItODFjMS1lYTNjZWU5MzY4ZjQuanBlZ5KTBc0CWM0BO5MJpmZhZDRkNwY/p8qku5ph2gm.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/jX5ktkuTURBXy83YTI0OWM5Ny1hN2E2LTRjMGItODFjMS1lYTNjZWU5MzY4ZjQuanBlZ5KTBc0CWM0BO5MJpmFiNzYyMwY/52l8jekjghv.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-22T10:58:35+00:00"
@@ -104,6 +174,28 @@
       "publishedAt": "2026-12-22T08:00:23+00:00"
     },
     {
+      "id": "eee97ea1357b1aeb977c",
+      "title": "Hasler et Öhri prolongent au FC Vaduz - Tickers BSL",
+      "excerpt": "Vous retrouvez ici au fil des jours et des semaines toute l’actualité des transferts…",
+      "url": "https://sfl.ch/articles/hasler-et-ohri-prolongent-au-fc-vaduz-tickers-bsl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1603573.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-22T07:00:00+00:00"
+    },
+    {
+      "id": "48f53b6f70edcc112ff0",
+      "title": "Hasler und Öhri verlängern beim FC Vaduz - Aktuelle News aus der BSL",
+      "excerpt": "Hier findest du eine Übersicht über alle News aus der Super…",
+      "url": "https://sfl.ch/de/articles/hasler-und-ohri-verlangern-beim-fc-vaduz-aktuelle-news-aus-der-bsl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1603573.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-22T06:30:00+00:00"
+    },
+    {
       "id": "26a08d1aaf52ac5cb135",
       "title": "Sportchef-Knatsch in Basel? Essende weg? GC ohne Krasniqi?",
       "excerpt": "Blick-Experte Pascal Schürpf zieht Winter-Bilanz. Wo er beim FCB eine Chance sieht, die zur Gefahr werden…",
@@ -119,6 +211,18 @@
       "excerpt": "Dezember 2026",
       "url": "https://www.bscyb.ch/news?nid=17772",
       "image": "https://bscyb.ch/cgi-bin/news/17772-news-3-20261222112653.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-21T23:00:00+00:00",
+      "dateOnly": true
+    },
+    {
+      "id": "059f4b8822710eb25a97",
+      "title": "Episode 3 mit Alvyn Sanches",
+      "excerpt": "«Drbii mit Gui»",
+      "url": "https://www.bscyb.ch/news?nid=17774",
+      "image": "https://bscyb.ch/cgi-bin/news/17774-news-3-20261222142818.jpg",
       "source": "BSC Young Boys",
       "official": true,
       "language": "de",
@@ -980,106 +1084,6 @@
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-18T17:48:56+00:00"
-    },
-    {
-      "id": "20e841c1a82a2a1d60b0",
-      "title": "Plötzlich hat Luzern ein Luxusproblem im Sturm",
-      "excerpt": "Hattrick-Held Daniel Mikolajewski ist zurück – und bleibt trotz anderslautender Gerüchte in Luzern. Ob er im letzten…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/das-fcl-inside-der-18-sl-runde-luxusproblem-im-sturm/drr4b0b",
-      "image": "https://ocdn.eu/pulscms-transforms/1/Gy7ktkuTURBXy8wZTkyYTQwZS0zMDJlLTRiNjktODBkZS0wZjU3Yzk1YzUzZWMuanBlZ5KTBc0CWM0BO5MJpjhiZjE1OAY/8ioal3uv70p.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T17:41:05+00:00"
-    },
-    {
-      "id": "1e67f32bdf6ff690098f",
-      "title": "Weckt Görtlers Wut-Interview die Espen auf?",
-      "excerpt": "Nach der 1:2-Pleite gegen Vaduz spricht Lukas Görtler Tacheles. Ob die Worte gegen Lausanne wirken werden und wer…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/weckt-goertlers-wut-interview-die-espen-auf/cvzr68c",
-      "image": "https://ocdn.eu/pulscms-transforms/1/LcZktkuTURBXy9lZGUxZGY2OS01MGVlLTQ0NmEtOTNjMS05OTQ1ZmNiN2JmMzAuanBlZ5KTBc0CWM0BO5MJpmU2NjNmMgY/uo3h1z1uqdk.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T17:38:01+00:00"
-    },
-    {
-      "id": "0cbda9409cc65e4b6abc",
-      "title": "FCZ-Koller blickt auf seine schwierige FCB-Zeit zurück",
-      "excerpt": "Marcel Koller weiss, was es bedeutet, beim Chaos-Klub FCB Trainer zu sein. Was er aus dieser Zeit…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/koller-blickt-auf-seine-schwierige-fcb-zeit-zurueck/88fg0wy",
-      "image": "https://ocdn.eu/pulscms-transforms/1/taZktkuTURBXy9lZjE5YzhlZS1hNTQ0LTQ2NTctYmYxMS1lMTdmOTZjNWMyMmMuanBlZ5KTBc0CWM0BO5MJpmJjZDFjOQY/9rg88j4nm9.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T17:35:40+00:00"
-    },
-    {
-      "id": "4cdda8c0b996935799b1",
-      "title": "GC-CEO zieht erste Saison-Zwischenbilanz",
-      "excerpt": "Vor dem letzten Spiel des Jahres wird die GC-Defensive von Personalsorgen geplagt. Und der neue CEO spricht über die ersten…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/gc-inside-der-18-runde-ceo-zieht-saison-zwischenbilanz/ml6bedb",
-      "image": "https://ocdn.eu/pulscms-transforms/1/-xoktkuTURBXy81ZjhhNmRkMy0yODA0LTQ0ZDctYTA1OC1lN2MxODk1ZTg0NWMuanBlZ5KTBc0CWM0BO5MJpmFmZDAwYQY/d2fvc33f1la.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T16:51:25+00:00"
-    },
-    {
-      "id": "e6a6b386e1e54f214ab2",
-      "title": "SFL sorgt für ereignisreichen Valentinstag",
-      "excerpt": "Die Swiss Football League (SFL) hat am Freitag die restlichen Runden bekanntgegeben. Vor allem der Valentinstag hat es in…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-swiss-football-league-legt-spielplan-fest/r0fv625",
-      "image": "https://ocdn.eu/pulscms-transforms/1/x3GktkuTURBXy9jYTFkMThiNC1hNzU3LTRlMmEtYjgyNC00OTU2ZjU3MjAzODIuanBlZ5KTBc0CWM0BO5MJpjNkNzU2NQY/a1t9iychepf.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T16:38:44+00:00"
-    },
-    {
-      "id": "954b98acd20d8b9ce3ad",
-      "title": "Trainer Jokanovic spricht vor seinem letzten FCB-Spiel",
-      "excerpt": "Der Klassiker gegen den FCZ am Samstagabend (20.30 Uhr) wird mit grosser Sicherheit das letzte Spiel von…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/jokanovic-spricht-vor-seinem-letzten-fcb-spiel/gbfgkg8",
-      "image": "https://ocdn.eu/pulscms-transforms/1/zpvktkuTURBXy8zNDUyNTQ5OC1mYmViLTRhMjctYjI5YS0zNWIwNWM1MDE5MzEuanBlZ5KTBc0CWM0BO5MJpmVkY2NjNwY/ag36thkmwpv.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T16:35:04+00:00"
-    },
-    {
-      "id": "1ab7149af8bde27a4aa9",
-      "title": "Vaduz-Coach Schneider glaubt an Dalipi-Verbleib",
-      "excerpt": "Auf welcher Position Vaduz-Coach Marc Schneider mit Neuzugang Elio Rufener plant. Und weshalb es gegen den FC Lugano nichts…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/vaduz-inside-coach-schneider-glaubt-an-dalipi-verbleib/50m5ttz",
-      "image": "https://ocdn.eu/pulscms-transforms/1/ci2ktkuTURBXy80NTViODNkMi1jODUzLTQyY2EtOWE1Yy03MzBkMjM5MTA1NzMuanBlZ5KTBc0CWM0BO5MJpmYzZjMyZQY/zm6ivv2119c.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T15:23:52+00:00"
-    },
-    {
-      "id": "8c764d08d3388136da8c",
-      "title": "Diese Super-League-Spieler trotzen der Kälte",
-      "excerpt": "Während die Fans auf den Rängen dick eingepackt sind, verzichten einige Super-League-Spieler selbst bei Temperaturen rund um den Gefrierpunkt…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/diese-super-league-spieler-trotzen-der-kaelte/lxlkzzl",
-      "image": "https://ocdn.eu/pulscms-transforms/1/-wDktkuTURBXy9hYzY3MjA0Yy05ZDZmLTQyOTktYWM5Ny02ZGU4YWRjNjUzZTYuanBlZ5KTBc0CWM0BO5MJpjcxOTg5MgY/y1npmxx9jz.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T15:02:59+00:00"
-    },
-    {
-      "id": "b31c7df926b8f160be58",
-      "title": "«Erst, wenn es Minusgrade hat»",
-      "excerpt": "Acht Grad im Tessin sind für Marco Bürki kein Problem. Der Thuner Captain läuft kurzärmlig, andere Teamkollegen hingegen tragen…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/wann-wechseln-nico-maier-und-marco-buerki-auf-langaermlig/9ylqz67",
-      "image": "https://ocdn.eu/pulscms-transforms/1/QahktkuTURBXy82ZTU4MmUzMC0zMTlkLTQzNjktOGViMi1jYzRiMjEwNWE5ZDQuanBlZ5KTBc0CWM0BO5MJpjNlYzQ1YwY/qo445a65bfl.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T15:02:57+00:00"
-    },
-    {
-      "id": "07a9aede20a518465ff2",
-      "title": "Für Servette-Coach steht gegen YB viel auf dem Spiel",
-      "excerpt": "Bei Servette kommt vor dem letzten Spiel des Jahres gegen YB einiges zusammen. Gleich drei…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/trainer-gourvennec-kaempft-gegen-yb-auch-um-seinen-job/q6m54h2",
-      "image": "https://ocdn.eu/pulscms-transforms/1/C7CktkuTURBXy9kMmZlMjg0NS0zMGJkLTRhMTctOWFiYS04YTdkNjY3YjhkYzQuanBlZ5KTBc0CWM0BO5MJpmI4NTgxYgY/d4yf2s8gd6g.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-18T14:51:22+00:00"
     }
   ]
 }
