@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-25T12:19:53.663156+00:00",
-  "updatedAt": "2026-12-25T12:19:53.663156+00:00",
+  "checkedAt": "2026-12-26T11:45:08.349151+00:00",
+  "updatedAt": "2026-12-26T11:45:08.349151+00:00",
   "status": "ok",
   "sources": [
     {
@@ -29,14 +29,14 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "Blick",
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 10
+      "count": 5
     },
     {
       "name": "20 minutes",
@@ -57,10 +57,32 @@
       "language": "de",
       "url": "https://partner-feeds.20min.ch/rss/20minuten/sport/fussball",
       "ok": true,
-      "count": 8
+      "count": 7
     }
   ],
   "articles": [
+    {
+      "id": "ce53cceca860ab55e15d",
+      "title": "Alle YB-Tore der Runden 1 bis 18",
+      "excerpt": "Saison 2026/27",
+      "url": "https://www.bscyb.ch/news?nid=17771",
+      "image": "https://bscyb.ch/cgi-bin/news/17771-news-3-20261222074447.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-25T23:00:00+00:00",
+      "dateOnly": true
+    },
+    {
+      "id": "3a88924c4901ccaa09df",
+      "title": "Schweizer Kicker tauschen Fussballplatz mit Tonstudio",
+      "excerpt": "Loris Benito als Flamingo, Amir Abrashi als Platzwart und ein Super-League-Schiri als Hase: Elf bekannte Gesichter aus dem…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/abrashi-benito-und-co-sprechen-hoerspiel-zu-fc-flamingo-ein/0v1871d",
+      "image": "https://ocdn.eu/pulscms-transforms/1/MV4ktkuTURBXy84YWFhNTEzMS00ZTMzLTQzNjQtYTM1Ni0wMjQ0NTdkZDA4NDcuanBlZ5KTBc0CWM0BO5MJpjQxMzFiNAY/92no5epaj1b.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-25T17:05:52+00:00"
+    },
     {
       "id": "7b92a7de6177efe08500",
       "title": "Ludovic Magnin espère avoir du renfort dès le 2 janvier à la reprise de l'entraînement",
@@ -1068,26 +1090,6 @@
       "source": "Blick",
       "language": "fr",
       "publishedAt": "2026-12-20T09:10:41+00:00"
-    },
-    {
-      "id": "5f3564cc43f6112e9489",
-      "title": "«Mein Herz schlug mehr für YB als für Basel»",
-      "excerpt": "Nach verhaltenem Start ist Isaac Schmidt in den letzten Wochen bei YB so richtig durchgestartet…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/isaac-schmidt-erklaert-warum-er-mehr-herz-fuer-yb-als-basel-hat/mx2cq8z",
-      "image": "https://ocdn.eu/pulscms-transforms/1/KhUktkuTURBXy82MDg4MjFiNi00OGIzLTQxOTItODI0MC1jNzI3M2M2NjZmODYuanBlZ5KTBc0CWM0BO5MJpjk1NjczMwY/wslxufmcjz.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T09:05:38+00:00"
-    },
-    {
-      "id": "cc60a1064923f544d941",
-      "title": "KRASSniqi sorgt mit verrückten Zahlen für fröhliche GC-Weihnachten",
-      "excerpt": "Was für ein Jahresabschluss: Trotz 1:2-Pausenrückstand gewinnt GC gegen den FC Luzern. Mittendrin steht einmal mehr…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/gc-samuel-krasniqi-dreht-spiel-und-liefert-traum-werte/llty82f",
-      "image": "https://ocdn.eu/pulscms-transforms/1/rgvktkuTURBXy84NzI3Mzc1Yy1mNzNhLTRhM2ItOGIzNy1hNzRhNzE0NDYwNTUuanBlZ5KTBc0CWM0BO5MJpjhhMTAyOQY/wxfapaml2db.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T08:04:19+00:00"
     }
   ]
 }
