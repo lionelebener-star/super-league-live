@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-26T11:45:08.349151+00:00",
-  "updatedAt": "2026-12-26T11:45:08.349151+00:00",
+  "checkedAt": "2026-12-27T11:52:04.654978+00:00",
+  "updatedAt": "2026-12-27T11:52:04.654978+00:00",
   "status": "ok",
   "sources": [
     {
@@ -29,14 +29,14 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 2
+      "count": 0
     },
     {
       "name": "Blick",
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 2
     },
     {
       "name": "20 minutes",
@@ -57,10 +57,20 @@
       "language": "de",
       "url": "https://partner-feeds.20min.ch/rss/20minuten/sport/fussball",
       "ok": true,
-      "count": 7
+      "count": 6
     }
   ],
   "articles": [
+    {
+      "id": "15cd05fd620ce7fbe9dd",
+      "title": "Abstiegskämpfer Abrashi spricht Klartext",
+      "excerpt": "Mitten im Abstiegskampf nimmt sich Amir Abrashi Zeit und verrät, was ihm nach dem Aufstehen wehtut. Was GC in der…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/amir-abrashi-im-interview-ueber-gc-seine-fitness-und-wechselvebot/rdgz4bm",
+      "image": "https://ocdn.eu/pulscms-transforms/1/HMEktkuTURBXy84MzEyYTRkYy0wM2QxLTQzNTctYjM4YS01MzM3ZGEyMTBhMDUuanBlZ5KTBc0CWM0BO5MJpjhjMjM0OQY/eqtsxj0ajap.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-27T09:28:25+00:00"
+    },
     {
       "id": "ce53cceca860ab55e15d",
       "title": "Alle YB-Tore der Runden 1 bis 18",
@@ -78,7 +88,7 @@
       "title": "Schweizer Kicker tauschen Fussballplatz mit Tonstudio",
       "excerpt": "Loris Benito als Flamingo, Amir Abrashi als Platzwart und ein Super-League-Schiri als Hase: Elf bekannte Gesichter aus dem…",
       "url": "https://www.blick.ch/sport/fussball/superleague/abrashi-benito-und-co-sprechen-hoerspiel-zu-fc-flamingo-ein/0v1871d",
-      "image": "https://ocdn.eu/pulscms-transforms/1/MV4ktkuTURBXy84YWFhNTEzMS00ZTMzLTQzNjQtYTM1Ni0wMjQ0NTdkZDA4NDcuanBlZ5KTBc0CWM0BO5MJpjQxMzFiNAY/92no5epaj1b.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/2OcktkuTURBXy84YWFhNTEzMS00ZTMzLTQzNjQtYTM1Ni0wMjQ0NTdkZDA4NDcuanBlZ5KTBc0CWM0BO5MJpmJjMjA0YgY/roaco4rwtzq.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-25T17:05:52+00:00"
@@ -203,6 +213,18 @@
       "excerpt": "AWSL-Spielplan",
       "url": "https://www.bscyb.ch/news?nid=17776",
       "image": "https://bscyb.ch/cgi-bin/news/17776-news-3-20261224135743.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-23T23:00:00+00:00",
+      "dateOnly": true
+    },
+    {
+      "id": "f98962011590fba78b3d",
+      "title": "Marcel Brülhart und Christoph Spycher",
+      "excerpt": "YB sagt Merci",
+      "url": "https://www.bscyb.ch/news?nid=17775",
+      "image": "https://bscyb.ch/cgi-bin/news/17775-news-3-20261223162747.jpg",
       "source": "BSC Young Boys",
       "official": true,
       "language": "de",
@@ -414,18 +436,6 @@
       "source": "20 minutes",
       "language": "fr",
       "publishedAt": "2026-12-23T05:50:40+00:00"
-    },
-    {
-      "id": "f98962011590fba78b3d",
-      "title": "Marcel Brülhart und Christoph Spycher",
-      "excerpt": "YB sagt Merci",
-      "url": "https://www.bscyb.ch/news?nid=17775",
-      "image": "https://bscyb.ch/cgi-bin/news/17775-news-3-20261223162747.jpg",
-      "source": "BSC Young Boys",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-22T23:00:00+00:00",
-      "dateOnly": true
     },
     {
       "id": "b3b0cd1604d058f9eacc",
@@ -1080,16 +1090,6 @@
       "source": "20 Minuten",
       "language": "de",
       "publishedAt": "2026-12-20T09:17:26+00:00"
-    },
-    {
-      "id": "9b8998ceedaeab10d878",
-      "title": "Au Servette FC, «on ne travaille pas bien, on travaille très bien»",
-      "excerpt": "Avant le dernier match de l'année et la réception de Young Boys…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/football-jocelyn-gourvennec-confiant-avant-servette-young-boys/wvy8hd3",
-      "image": "https://ocdn.eu/pulscms-transforms/1/H-wktkuTURBXy85MDM5OTU3NC0wNjBiLTRmNzctOTFjMi1iNDFlN2Y1NGU5NzYuanBlZ5KTBc0CWM0BO5MJpjdlYzlhZgY/rvxxb569s1.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T09:10:41+00:00"
     }
   ]
 }
