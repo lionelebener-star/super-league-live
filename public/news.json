@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-27T11:52:04.654978+00:00",
-  "updatedAt": "2026-12-27T11:52:04.654978+00:00",
+  "checkedAt": "2026-12-28T14:28:14.959426+00:00",
+  "updatedAt": "2026-12-28T14:28:14.959426+00:00",
   "status": "ok",
   "sources": [
     {
@@ -15,7 +15,7 @@
       "language": "fr",
       "url": "https://sfl.ch/",
       "ok": true,
-      "count": 9
+      "count": 10
     },
     {
       "name": "Swiss Football League",
@@ -29,14 +29,14 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Blick",
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "20 minutes",
@@ -50,7 +50,7 @@
       "language": "fr",
       "url": "https://partner-feeds.20min.ch/rss/20minutes/sports/football",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "20 Minuten",
@@ -62,11 +62,105 @@
   ],
   "articles": [
     {
+      "id": "681a2d72931fc0f89656",
+      "title": "Ein Lehrer mit Bananen-Tick soll den FCB retten",
+      "excerpt": "Ex-Karlsruhe-Trainer Christian Eichner (44) folgt in Basel auf Slavisa Jokanovic (58). Doch wer ist der Menschenfänger…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/christian-eichner-lehrer-mit-bananen-tick-soll-den-fcb-retten/26vqq96",
+      "image": "https://ocdn.eu/pulscms-transforms/1/cclktkuTURBXy82ZTc4YzA0OS1jNzAyLTQzYWUtODExMC0wOGQzMDMyOTRiM2YuanBlZ5KTBc0CWM0BO5MJpjA5OTFiNQY/0lhpmphg3auo.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-28T11:07:37+00:00"
+    },
+    {
+      "id": "4a3db412ecd8f8f64c6d",
+      "title": "Le FC Bâle tient son nouvel entraîneur pour tenter de sortir de la crise",
+      "excerpt": "Le FC Bâle a officialisé l'arrivée de Christian Eichner pour…",
+      "url": "https://www.blick.ch/fr/sport/football/super_league/football-christian-eichner-est-le-nouvel-entraineur-du-fc-bale/jkv1yls",
+      "image": "https://ocdn.eu/pulscms-transforms/1/M8FktkuTURBXy9jZDcwZTg0OC0wY2ZhLTQyNmItYjg3MC1jNGQ0MGNkZmE0ZDAuanBlZ5KTBc0CWM0BO5MJpmFlZmYyMAY/wkrucdc6vyf.jpg",
+      "source": "Blick",
+      "language": "fr",
+      "publishedAt": "2026-12-28T09:45:56+00:00"
+    },
+    {
+      "id": "fa24ba2735c411593882",
+      "title": "Le FC Bâle engage un nouvel entraîneur allemand",
+      "excerpt": "L'ancien défenseur Christian Eichner arrive de seconde division allemande. Il a signé à Bâle jusqu'en 2029.",
+      "url": "https://www.20min.ch/fr/story/christian-eichner-le-fc-bale-engage-un-nouvel-entraineur-allemand-103692620",
+      "image": "https://image.20min.ch/2026/12/28/14d41829-2bfc-430c-8e87-759f8da421ca.jpg?s=8a298df771155b9dcf269007b3c4197a",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-28T09:18:52+00:00"
+    },
+    {
+      "id": "e3585e160c871f260ece",
+      "title": "Christian Eichner wird neuer Cheftrainer des FCB",
+      "excerpt": "Der FC Basel hat einen neuen Trainer. Am Montag stellt der Club Christian Eichner vor.",
+      "url": "https://www.20min.ch/story/deutscher-kommt-christian-eichner-wird-neuer-cheftrainer-des-fcb-103692600",
+      "image": "https://image.20min.ch/2026/12/28/5d554a7f-a679-4568-a16d-62eb210be8a5.jpg?s=de0af0974d8526abfc8fa7ec22ab675b",
+      "source": "20 Minuten",
+      "language": "de",
+      "publishedAt": "2026-12-28T09:05:23+00:00"
+    },
+    {
+      "id": "59b9f36f250affd33f3e",
+      "title": "Der FCB hat seinen neuen Trainer gefunden",
+      "excerpt": "Christian Eichner wird neuer Trainer des FC Basel. Wie von Blick angekündigt, folgt der Deutsche auf Jokanovic.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/christian-eichner-wird-neuer-trainer-des-fc-basel/9tgmz7c",
+      "image": "https://ocdn.eu/pulscms-transforms/1/n50ktkuTURBXy9jZDcwZTg0OC0wY2ZhLTQyNmItYjg3MC1jNGQ0MGNkZmE0ZDAuanBlZ5KTBc0CWM0BO5MJpmUzYWM3NwY/o0o6dbfafq9.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-28T09:02:57+00:00"
+    },
+    {
+      "id": "8f10e6999288ceab5cd5",
+      "title": "Christian Eichner nouvel entraîneur du FCB",
+      "excerpt": "Le FC Bâle a nommé Christian Eichner au poste d’entraîneur principal. L’Allemand de 44 ans prendra les rênes…",
+      "url": "https://sfl.ch/articles/christian-eichner-nouvel-entraineur-du-fcb",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1377321.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-28T09:00:00+00:00"
+    },
+    {
+      "id": "f9733b21a372ef9aa8aa",
+      "title": "Christian Eichner neuer FCB-Trainer",
+      "excerpt": "Der FC Basel 1893 hat Christian Eichner als neuen Cheftrainer verpflichtet. Der 44-jährige Deutsche übernimmt die Mannschaft mit Beginn des…",
+      "url": "https://sfl.ch/de/articles/christian-eichner-neuer-fcb-trainer",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1377321.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-28T09:00:00+00:00"
+    },
+    {
+      "id": "c4dff0fd9241def61e5c",
+      "title": "Die besten Lacher und Versprecher",
+      "excerpt": "Outtakes 2026",
+      "url": "https://www.bscyb.ch/news?nid=17777",
+      "image": "https://bscyb.ch/cgi-bin/news/17777-news-3-20261228140444.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-27T23:00:00+00:00",
+      "dateOnly": true
+    },
+    {
+      "id": "a92038c0b7949863bab2",
+      "title": "«Ich esse kaum Fleisch in der Schweiz, weil es nicht halal ist»",
+      "excerpt": "Bekhruz Karimov beackert beim FC Lugano seit letztem August die rechte Abwehrseite…",
+      "url": "https://www.20min.ch/story/lugano-ich-esse-kaum-fleisch-in-der-schweiz-weil-es-nicht-halal-ist-103692314",
+      "image": "https://image.20min.ch/2026/12/27/0c490b07-3a7c-4735-8b67-39cb9bb2dcb7.jpg?s=49783451863d4cb89c849e932f89ff87",
+      "source": "20 Minuten",
+      "language": "de",
+      "publishedAt": "2026-12-27T19:47:30+00:00"
+    },
+    {
       "id": "15cd05fd620ce7fbe9dd",
       "title": "Abstiegskämpfer Abrashi spricht Klartext",
       "excerpt": "Mitten im Abstiegskampf nimmt sich Amir Abrashi Zeit und verrät, was ihm nach dem Aufstehen wehtut. Was GC in der…",
       "url": "https://www.blick.ch/sport/fussball/superleague/amir-abrashi-im-interview-ueber-gc-seine-fitness-und-wechselvebot/rdgz4bm",
-      "image": "https://ocdn.eu/pulscms-transforms/1/HMEktkuTURBXy84MzEyYTRkYy0wM2QxLTQzNTctYjM4YS01MzM3ZGEyMTBhMDUuanBlZ5KTBc0CWM0BO5MJpjhjMjM0OQY/eqtsxj0ajap.jpg",
+      "image": "https://ocdn.eu/pulscms-transforms/1/wy_ktkuTURBXy84MzEyYTRkYy0wM2QxLTQzNTctYjM4YS01MzM3ZGEyMTBhMDUuanBlZ5KTBc0CWM0BO5MJpjFlOTdkNAY/2an5radchub.jpg",
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-27T09:28:25+00:00"
@@ -222,7 +316,7 @@
     {
       "id": "f98962011590fba78b3d",
       "title": "Marcel Brülhart und Christoph Spycher",
-      "excerpt": "YB sagt Merci",
+      "excerpt": "YB sagt MERCI",
       "url": "https://www.bscyb.ch/news?nid=17775",
       "image": "https://bscyb.ch/cgi-bin/news/17775-news-3-20261223162747.jpg",
       "source": "BSC Young Boys",
@@ -1000,96 +1094,6 @@
       "source": "20 minutes",
       "language": "fr",
       "publishedAt": "2026-12-20T15:19:05+00:00"
-    },
-    {
-      "id": "a9d2ab5e1c6830a69613",
-      "title": "YB n’a pas eu à être bon pour battre Servette",
-      "excerpt": "Les Bernois se sont imposés dimanche au Stade de Genève, grâce à deux penalties…",
-      "url": "https://www.20min.ch/fr/story/super-league-servette-accueille-yb-pour-se-relancer-dans-le-top-6-103688866",
-      "image": "https://image.20min.ch/2026/12/20/295e9db5-d9bd-432f-8b16-86da071195b1.jpg?s=5312e27c50033c0b3de4b328735bbd42",
-      "source": "20 minutes",
-      "language": "fr",
-      "publishedAt": "2026-12-20T15:17:29+00:00"
-    },
-    {
-      "id": "63fb8b5838827a0936ca",
-      "title": "Scharfe Kritik von Lugano-Captain Steffen",
-      "excerpt": "Lugano rettet trotz eines 0:2-Rückstands spät noch einen Punkt in Vaduz. Die Liechtensteiner müssen nach einer frühen Roten Karte…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/lugano-rettet-in-wilder-partie-in-vaduz-spaet-einen-punkt/bpy2xc8",
-      "image": "https://ocdn.eu/pulscms-transforms/1/DLpktkuTURBXy9mYTc3YzVhYi01ZmViLTQ3ZTMtYjA1ZS05MmIwN2UwNjIyYTMuanBlZ5KTBc0CWM0BO5MJpjg3ZWZhNgY/xubdshvexx8.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T15:05:14+00:00"
-    },
-    {
-      "id": "ff78c70a9ccf9fd10c08",
-      "title": "Sion-Fans heizen vor dem Spiel in Thun ordentlich ein",
-      "excerpt": "Vor dem Super-League-Duell in Thun machen die mitgereisten Sion-Fans ordentlich Lärm. Mit Gesängen, Trommeln und…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-sion-fans-zuenden-pyro-vor-dem-spiel-in-thun/vkp9ypv",
-      "image": "https://ocdn.eu/pulscms-transforms/1/nBXktkuTURBXy80NjFkMTYzMC1lNjc1LTRiMmMtOGUyMC1hYWJmMDM2ZTAxMjYuanBlZ5KTBc0CWM0BO5MJpjRkMzM5YQY/2d5kvzfhb6t.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T14:47:49+00:00"
-    },
-    {
-      "id": "8df29f0802d9d84b866b",
-      "title": "Steve Rouiller va franchir la barre des 300 matches avec Servette",
-      "excerpt": "Ce dimanche face à Young Boys, Steve Rouiller va disputer son 300e match…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/steve-rouiller-va-franchir-la-barre-des-300-matches-avec-servette/hqqz50w",
-      "image": "https://ocdn.eu/pulscms-transforms/1/tiqktkuTURBXy9kNWNkZGI0Ni0yNmYxLTQyYjQtOGM3Yi0zYzliOGFmN2UwYWYuanBlZ5KTBc0CWM0BO5MJpmFiZjQxOQY/474auf4z3pm.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T13:19:16+00:00"
-    },
-    {
-      "id": "2451462e2bb3f4ae04aa",
-      "title": "Beim FCL herrscht nach GC-Pleite Ratlosigkeit",
-      "excerpt": "Statt besinnlicher Festtage herrscht beim FC Luzern nach der bitteren Pleite bei GC pure Ratlosigkeit. Trainer und Spieler…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/fc-luzern-nach-gc-pleite-portmann-dorn-and-owusu-reden-klartext/3tf45rm",
-      "image": "https://ocdn.eu/pulscms-transforms/1/-fhktkuTURBXy9jYTBjMzA0Yy04NDczLTRlMjYtYjI4Zi0xNjJjZjZjMzg3MjIuanBlZ5KTBc0CWM0BO5MJpmQ2MmM1MAY/hqd5tx7wycg.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T12:30:31+00:00"
-    },
-    {
-      "id": "f6f38dd556b6d2ca9e04",
-      "title": "Blick überrascht Jokanovic mit TV-Aussage von FCB-Boss",
-      "excerpt": "Der Technische Direktor Andreas Herrmann kündigt vor dem Spiel gegen den FCZ im TV-Interview Gespräche mit Slavisa…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/slavisa-jokanovic-fcb-trainer-spricht-nach-fcz-spiel/fqps88z",
-      "image": "https://ocdn.eu/pulscms-transforms/1/9lvktkuTURBXy9kN2EyYTVkYy04YWNhLTQzNWUtYjYzMy0zYzM1NjYxMDJhNGEuanBlZ5KTBc0CWM0BO5MJpjAwN2I4MgY/w45ngis98vm.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T11:23:09+00:00"
-    },
-    {
-      "id": "249cbaa80d00d4546e7c",
-      "title": "Kein Jahresende nach FCSG-Gusto – Liga-Spitze entfernt sich",
-      "excerpt": "Nur ein Sieg aus den Spielen gegen die Liga-Kellerkinder GC, Vaduz und Lausanne – der FC…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/st-gallen-beendet-das-jahr-auf-der-bremsspur/58mhmls",
-      "image": "https://ocdn.eu/pulscms-transforms/1/aqBktkuTURBXy8yMWJiMDFkZS0xOTYwLTQ2OTItOWUzNS1iZTI1MzQ0Y2M3MTcuanBlZ5KTBc0CWM0BO5MJpjRhMmQ4MgY/qk5uwu1sfzc.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T10:29:35+00:00"
-    },
-    {
-      "id": "1da33825b95f38676e6a",
-      "title": "Le LS pas récompensé: «J’ai peur que ces points-là nous manquent à la fin»",
-      "excerpt": "Lausanne finit l'année par un match nul fou face à…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/le-ls-pas-recompense-jai-peur-que-ces-points-la-nous-manquent-a-la-fin/ktcnvsv",
-      "image": "https://ocdn.eu/pulscms-transforms/1/BA1ktkuTURBXy82OTE2NWY5NS1kY2MxLTQwY2EtYmI5Yi05NDUxZDA5OGUwNzUuanBlZ5KTBc0CWM0BO5MJpjMwZDJjNwY/53zmlbuee5.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T09:18:01+00:00"
-    },
-    {
-      "id": "74d237077fccca49fad1",
-      "title": "«Morgen geht mein Flieger – weiss nicht, was passiert»",
-      "excerpt": "Am Ende ein sinnbildliches Jahresende für den FC Basel: Das chaotische Spiel gegen den FC…",
-      "url": "https://www.20min.ch/story/fc-basel-zukunft-von-trainer-slavisa-jokanovic-ist-offen-103688541",
-      "image": "https://image.20min.ch/2026/12/19/3ea82997-e9af-4b0f-83a8-77db14b7c009.png?s=f34559bdf7c7682c124e37c311c4b678",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-20T09:17:26+00:00"
     }
   ]
 }
