@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-28T14:28:14.959426+00:00",
-  "updatedAt": "2026-12-28T14:28:14.959426+00:00",
+  "checkedAt": "2026-12-29T13:38:33.512045+00:00",
+  "updatedAt": "2026-12-29T13:38:33.512045+00:00",
   "status": "ok",
   "sources": [
     {
@@ -36,7 +36,7 @@
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 5
     },
     {
       "name": "20 minutes",
@@ -62,6 +62,46 @@
   ],
   "articles": [
     {
+      "id": "c55b7976bdc289b66ac4",
+      "title": "«Während der Geburt meines Sohnes lief im Hintergrund das Spiel»",
+      "excerpt": "Leonardo Bertone wurde im Mai mit Thun Meister und wechselte kurz darauf zur Überraschung…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/leonardo-bertone-ueber-sein-verruecktes-jahr-2026/jqlkyjl",
+      "image": "https://ocdn.eu/pulscms-transforms/1/QY-ktkuTURBXy9jYjgyYWMzOS1kMzc2LTQzYmEtODE1Ny1iMTEyNzcyZDQzMmMuanBlZ5KTBc0CWM0BO5MJpjYxZDk5MgY/953sm6qcq5o.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-28T23:05:45+00:00"
+    },
+    {
+      "id": "796295858dc10b71ffbe",
+      "title": "Wer sind die besten Goalies der Hinrunde?",
+      "excerpt": "Das erste Halbjahr der Super-League-Saison ist Geschichte. Welche Goalies überzeugten bisher? Hier kommt das Blick-Halbjahreszeugnis.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-die-besten-goalies-der-bisherigen-saison/27hqbbe",
+      "image": "https://ocdn.eu/pulscms-transforms/1/jCXktkuTURBXy8yMWY3YTM4Ny1hOTJiLTRiYmQtODk1Mi01YjJhYzExMzUwNGMuanBlZ5KTBc0CWM0BO5MJpjhkM2FkZQY/8tffb5nozhp.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-28T19:10:21+00:00"
+    },
+    {
+      "id": "d90a7f416b80729d7c8c",
+      "title": "Bringt GC seinen aussortierten Verteidiger los?",
+      "excerpt": "Maximilian Ullmann steht offenbar vor einem Wechsel nach Österreich. Bei GC spielt der Verteidiger in dieser Saison keine…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/maximilian-ullmann-steht-offenbar-vor-wechsel-zu-ex-klub/m4f2nfs",
+      "image": "https://ocdn.eu/pulscms-transforms/1/plvktkuTURBXy8zOTY1NjdlMi03YjM4LTQwOGUtYjRkNS00ZDM5NGM1ZTE3OTMuanBlZ5KTBc0CWM0BO5MJpmRkNjBkMAY/v23cdp2upmh.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-28T17:46:13+00:00"
+    },
+    {
+      "id": "00d2e36d525783740166",
+      "title": "FCB im absoluten Elend: Wer ist David Degens elfter Trainer?",
+      "excerpt": "Ethik, Mathematik und Geografie hat Christian Eichner auf Lehramt studiert. Als die Zusage für…",
+      "url": "https://www.20min.ch/story/christian-eichner-vom-lehramtsstudium-auf-die-fcb-trainerbank-103690075",
+      "image": "https://image.20min.ch/2026/12/28/430269c0-461e-4493-8dcc-f461af6373b0.jpg?s=fb3c6a14fc45c90da170bf123bcc7935",
+      "source": "20 Minuten",
+      "language": "de",
+      "publishedAt": "2026-12-28T16:49:19+00:00"
+    },
+    {
       "id": "681a2d72931fc0f89656",
       "title": "Ein Lehrer mit Bananen-Tick soll den FCB retten",
       "excerpt": "Ex-Karlsruhe-Trainer Christian Eichner (44) folgt in Basel auf Slavisa Jokanovic (58). Doch wer ist der Menschenfänger…",
@@ -70,6 +110,28 @@
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-28T11:07:37+00:00"
+    },
+    {
+      "id": "09706c00c94e14cf6070",
+      "title": "Sasivari nommé entraîneur adjoint du FC Aarau - Tickers DCL",
+      "excerpt": "Vous retrouverez ici au fil des jours et des semaines toute l’actualité des transferts…",
+      "url": "https://sfl.ch/articles/sasivari-nomme-entraineur-adjoint-du-fc-aarau-tickers-dcl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1593453.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "id": "28b85def31706f5cd833",
+      "title": "Sasivari wird Assistenztrainer beim FC Aarau - Aktuelle News aus der DCL",
+      "excerpt": "Hier findest du eine Übersicht über alle Neuigkeiten aus der dieci Challenge…",
+      "url": "https://sfl.ch/de/articles/sasivari-wird-assistenztrainer-beim-fc-aarau-aktuelle-news-aus-der-dcl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1593453.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-28T10:00:00+00:00"
     },
     {
       "id": "4a3db412ecd8f8f64c6d",
@@ -84,7 +146,7 @@
     {
       "id": "fa24ba2735c411593882",
       "title": "Le FC Bâle engage un nouvel entraîneur allemand",
-      "excerpt": "L'ancien défenseur Christian Eichner arrive de seconde division allemande. Il a signé à Bâle jusqu'en 2029.",
+      "excerpt": "L'ancien défenseur Christian Eichner arrive de la seconde division allemande. Il a signé à Bâle jusqu'en…",
       "url": "https://www.20min.ch/fr/story/christian-eichner-le-fc-bale-engage-un-nouvel-entraineur-allemand-103692620",
       "image": "https://image.20min.ch/2026/12/28/14d41829-2bfc-430c-8e87-759f8da421ca.jpg?s=8a298df771155b9dcf269007b3c4197a",
       "source": "20 minutes",
@@ -1034,66 +1096,6 @@
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-20T17:19:24+00:00"
-    },
-    {
-      "id": "cc16501b1c02f82d4519",
-      "title": "Not-Keeper brilliert mit Bestnote – auch Jubilar überzeugt",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Noten vom 2:2 von Vaduz gegen Lugano.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-vaduz-noten-gegen-lugano-runde-18/m5sby3k",
-      "image": "https://ocdn.eu/pulscms-transforms/1/mFLktkuTURBXy80ODYxYmI5YS04ZjI5LTRlOTMtYWMzYy04OTgwYTMzYThiNDAuanBlZ5KTBc0CWM0BO5MJpjUwZWMzMQY/1kd3d48lkzi.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T17:05:03+00:00"
-    },
-    {
-      "id": "9a160d79df89154edcc7",
-      "title": "YB-Boss Spycher über die Wechselgerüchte um Sanches",
-      "excerpt": "Die Young Boys wollen die Saison mit Alvyn Sanches zu Ende spielen. Sportvorstand Christoph Spycher befürwortet einen…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/christoph-spycher-yb-will-sanches-erst-im-sommer-abgeben/fr5kyqj",
-      "image": "https://ocdn.eu/pulscms-transforms/1/jzzktkuTURBXy9lZDhkYWEzZC1lZTkxLTRjZWQtYjNlNS0xOTQ3MzE0NmNhMmUuanBlZ5KTBc0CWM0BO5MJpjFlYmUyMQY/pet3unvuis.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T16:28:23+00:00"
-    },
-    {
-      "id": "46aa14c69cffa3a86df0",
-      "title": "Le leader Lugano sauve les meubles face à un Vaduz héroïque",
-      "excerpt": "A 10 contre 11 durant près de 80 minutes, Vaduz a fini par…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/super-league-lugano-arrache-le-nul-face-a-vaduz/06vp41n",
-      "image": "https://ocdn.eu/pulscms-transforms/1/fqOktkuTURBXy80MWQ0OTU0OS1jMWY5LTQ4ZTAtODg0ZC1mOGNmYjdjY2E1YTMuanBlZ5KTBc0CWM0BO5MJpjU1MGRlZQY/jley3w8rnur.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T15:25:16+00:00"
-    },
-    {
-      "id": "b8c9804ebee67b16fbe4",
-      "title": "Samuel Essende peut-il battre un record vieux de plus de 70 ans?",
-      "excerpt": "Avec 14 buts en 12 matches, Samuel Essende affiche des statistiques impressionnantes…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/super-league-samuel-essende-affole-les-compteurs-a-yb/47rtdml",
-      "image": "https://ocdn.eu/pulscms-transforms/1/FQDktkuTURBXy9mZTdhYTFlZS0wZjM4LTQ3MjMtYTE2OS03OTEzZTVhMjE5NWIuanBlZ5KTBc0CWM0BO5MJpjQzNzcxYgY/h0i8t12ylr.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T15:24:25+00:00"
-    },
-    {
-      "id": "ef09bbb97e3487620c4b",
-      "title": "«J'aurais pu marquer quatre buts»",
-      "excerpt": "Samuel Essende a porté les Young Boys vers la victoire grâce à un triplé face à Lausanne-Sport (5-1), pour…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/super-league-samuel-essende-reagit-a-la-victoire-5-1-dyb-face-a-lausanne/t3lvdgg",
-      "image": "https://ocdn.eu/pulscms-transforms/1/vatktkuTURBXy84NDVjNTVhYi03YmE1LTRjNDYtYTEyYS0xMzYyNWRjMGI2NTIuanBlZ5KTBc0CWM0BO5MJpjNkOTg3NgY/4xy3jpqbac9.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T15:24:21+00:00"
-    },
-    {
-      "id": "0383c46f64cb75ae8834",
-      "title": "Victoire de Sion contre Thoune",
-      "excerpt": "Sion était venu pour marquer des points, c'est chose faite, mais le match n'a pas été parfait, avec plusieurs…",
-      "url": "https://www.20min.ch/fr/story/football-suivez-en-direct-la-rencontre-entre-thoune-et-sion-103688760",
-      "image": "https://image.20min.ch/2026/12/20/a267dc17-c65b-44eb-abd4-226ee91f522f.jpg?s=9dfd5f06a3392a583fb9db9c97e5a53e",
-      "source": "20 minutes",
-      "language": "fr",
-      "publishedAt": "2026-12-20T15:19:05+00:00"
     }
   ]
 }
