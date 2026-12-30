@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-29T13:38:33.512045+00:00",
-  "updatedAt": "2026-12-29T13:38:33.512045+00:00",
+  "checkedAt": "2026-12-30T12:54:54.678021+00:00",
+  "updatedAt": "2026-12-30T12:54:54.678021+00:00",
   "status": "ok",
   "sources": [
     {
@@ -15,21 +15,21 @@
       "language": "fr",
       "url": "https://sfl.ch/",
       "ok": true,
-      "count": 10
+      "count": 7
     },
     {
       "name": "Swiss Football League",
       "language": "de",
       "url": "https://sfl.ch/de",
       "ok": true,
-      "count": 9
+      "count": 7
     },
     {
       "name": "Blick",
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "name": "Blick",
@@ -50,17 +50,101 @@
       "language": "fr",
       "url": "https://partner-feeds.20min.ch/rss/20minutes/sports/football",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "20 Minuten",
       "language": "de",
       "url": "https://partner-feeds.20min.ch/rss/20minuten/sport/fussball",
       "ok": true,
-      "count": 6
+      "count": 5
     }
   ],
   "articles": [
+    {
+      "id": "59bc9f95b06e109a737b",
+      "title": "Le Vaudois Andrea Binotto nouveau coach de Rapperswil-Jona",
+      "excerpt": "Andrea Binotto va découvrir la Suisse alémanique. Le technicien vaudois de 56 ans prend les commandes…",
+      "url": "https://www.20min.ch/fr/story/football-le-vaudois-andrea-binotto-nouveau-coach-de-rapperswil-jona-103694138",
+      "image": "https://media.20min.ch/7/image/2023/12/27/fe9d93b7-9915-4b5f-bd75-b10494a4da74.jpeg?s=9d9894d3beb7728e9355b6f81bd6f4f7",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-30T11:15:48+00:00"
+    },
+    {
+      "id": "0157a294a52aa50a1012",
+      "title": "«Der ist für mich wie Gott»",
+      "excerpt": "Während andere mit 36 Jahren den Fussballruhestand geniessen, ackert sich Amir Abrashi Woche für Woche in der Super…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/gc-captain-amir-abrashi-lueftet-fitness-geheimnis-mini-story/kp0dtt8",
+      "image": "https://ocdn.eu/pulscms-transforms/1/DDuktkuTURBXy80MmYxODY3Yy1lOTZhLTQ4NzEtYWFlZi1lMzAzZjIxMDU1NzcuanBlZ5KTBc0CWM0BO5MJpmFiODJmMwY/rd4u21nikj9.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-30T09:44:58+00:00"
+    },
+    {
+      "id": "88514168972bf701569b",
+      "title": "Binotto à la découverte de la Suisse alémanique",
+      "excerpt": "Le FC Rapperswil-Jona a nommé Andrea Binotto à la tête de sa première équipe. Après avoir…",
+      "url": "https://sfl.ch/articles/binotto-a-la-decouverte-de-la-suisse-alemanique",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1480561.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2026-12-30T09:30:00+00:00"
+    },
+    {
+      "id": "6b3603b2171b0683cb36",
+      "title": "Binotto entdeckt die Deutschschweiz",
+      "excerpt": "Der FC Rapperswil-Jona hat Andrea Binotto zum neuen Cheftrainer ernannt. Nach Stationen bei drei Westschweizer Klubs in der dieci Challenge…",
+      "url": "https://sfl.ch/de/articles/binotto-entdeckt-die-deutschschweiz",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1480561.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-30T09:30:00+00:00"
+    },
+    {
+      "id": "1a9fba90fe331d92ed4e",
+      "title": "Danke für eure Unterstützung!",
+      "excerpt": "#ybforever",
+      "url": "https://www.bscyb.ch/news?nid=17778",
+      "image": "https://bscyb.ch/cgi-bin/news/17778-news-3-20261229164026.jpg",
+      "source": "BSC Young Boys",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2026-12-29T23:00:00+00:00",
+      "dateOnly": true
+    },
+    {
+      "id": "9b64f368bc5bae3edd67",
+      "title": "«Die Deutschen machen Raclette mit komischen Sachen»",
+      "excerpt": "St. Gallens deutscher Fussballer Tom Gaal geniesst sein Raclette mit Mozzarella-Reibkäse. Seine Freundin kanns kaum glauben.",
+      "url": "https://www.20min.ch/story/fcsg-tom-gaal-raclette-mozzarella-freundin-eleni-rittmann-tiktok-103693089",
+      "image": "https://image.20min.ch/2026/12/28/3ca0d194-fe18-42c4-bca7-21a515ca0642.png?s=77b6f454b3fe6eecab2da9309699792f",
+      "source": "20 Minuten",
+      "language": "de",
+      "publishedAt": "2026-12-29T16:42:02+00:00"
+    },
+    {
+      "id": "accc7ed806402b73a8b8",
+      "title": "Wer sind die besten Innenverteidiger der Hinrunde?",
+      "excerpt": "Kein Basler und kein Luzerner, dafür zwei Tessiner und ein GC-Youngster. Das sind die besten zehn Innenverteidiger…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-die-besten-verteidiger-der-hinrunde/7dsp246",
+      "image": "https://ocdn.eu/pulscms-transforms/1/NOcktkuTURBXy81ZWU0YjhlYy0zZjBjLTRjNmQtYTRmOC1hOGU0ZDU1MmNhYTIuanBlZ5KTBc0CWM0BO5MJpjdmNjJmZQY/awlc0h4dz.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-29T16:25:20+00:00"
+    },
+    {
+      "id": "8e72e600534e5d3c07bc",
+      "title": "Thoune, le néopromu champion que personne n’avait vu venir",
+      "excerpt": "À peine remonté dans l’élite, sans moyens comparables aux «grands clubs», le FC Thoune a…",
+      "url": "https://www.20min.ch/fr/story/retro-sport-2026-thoune-le-neo-promu-champion-que-personne-n-avait-vu-venir-103686455",
+      "image": "https://image.20min.ch/2026/12/16/6e71324d-7e42-43c3-aeae-9d829b2b8441.jpg?s=6980b34ec89391c75d76e9e94e48bd32",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-29T16:00:00+00:00"
+    },
     {
       "id": "c55b7976bdc289b66ac4",
       "title": "«Während der Geburt meines Sohnes lief im Hintergrund das Spiel»",
@@ -1016,86 +1100,6 @@
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-20T18:49:41+00:00"
-    },
-    {
-      "id": "c867c24594fab9c09fae",
-      "title": "Leistungsträger ungewohnt unauffällig – einer überzeugt",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Noten zum 2:1 von YB gegen Servette.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-yb-noten-gegen-servette-runde-18/w7e2v8s",
-      "image": "https://ocdn.eu/pulscms-transforms/1/r-dktkuTURBXy9lOTdiYjBmNy03NzM0LTRhZGEtYjlmZS1iM2Y2N2ZkOTM3NDcuanBlZ5KTBc0CWM0BO5MJpjdhM2I0ZQY/1glyw5jx975.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T18:42:47+00:00"
-    },
-    {
-      "id": "ce00f2465ca80c60c03a",
-      "title": "Not-Goalie von Vaduz glänzt und ist trotzdem enttäuscht",
-      "excerpt": "80 Minuten lang spielt Aufsteiger Vaduz gegen Lugano in Unterzahl und holt trotzdem einen Punkt. Dabei…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/not-goalie-buechel-von-vaduz-glaenzt-und-ist-trotzdem-enttaeuscht/hsrtlfh",
-      "image": "https://ocdn.eu/pulscms-transforms/1/iwFktkuTURBXy8yZDUxNDQ3ZS03YTY0LTQxYjYtOWMyMi1lYjBlOTExOWE0MDAuanBlZ5KTBc0CWM0BO5MJpjFiYjU4MgY/cn405mb7cvu.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T18:37:34+00:00"
-    },
-    {
-      "id": "117867ce5dde2da06dae",
-      "title": "Le match entre Bâle et Zurich reprendra en 2027, mais pas à 0-0!",
-      "excerpt": "Interrompu après 15 minutes à cause de la pluie, le choc…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/super-league-comment-sera-rejoue-le-match-bale-zurich/ncyyy8g",
-      "image": "https://ocdn.eu/pulscms-transforms/1/T4xktkuTURBXy81ZGUzMmI1OS0xMDljLTQxOWItYmZiMS05NDFkNTNlM2E3ZGMuanBlZ5KTBc0CWM0BO5MJpmY0NTdjMQY/10lau3u7hkw.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T18:32:52+00:00"
-    },
-    {
-      "id": "3dcefd07fdad8d3767e5",
-      "title": "«Je savais déjà à l’échauffement que ce serait difficile»",
-      "excerpt": "Bâle mène 1-0 dans le classique face à Zurich, mais la pluie gâche la fête…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/super-league-fcz-captain-kamberi-zum-spielabbruch-in-basel/yf8866z",
-      "image": "https://ocdn.eu/pulscms-transforms/1/GPlktkuTURBXy83ZTYzODI3Yi1lZjQ4LTRiMTktYTlmZS1lMzBkMDNlMDQ4NTkuanBlZ5KTBc0CWM0BO5MJpjk3YTMwZgY/kycfa36e3eq.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T18:32:50+00:00"
-    },
-    {
-      "id": "dfb5b378f112cb297280",
-      "title": "YB ist Wintermeister – dank Überflieger Essende",
-      "excerpt": "YB gewinnt in Genf mit 2:1 und überwintert als Tabellenführer. Liga-Überflieger Samuel Essende steht nach seinem Doppelpack…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/yb-ueberwintert-an-der-tabellenspitze/1nkecvd",
-      "image": "https://ocdn.eu/pulscms-transforms/1/znFktkuTURBXy83Yzc0ZGNjZC1mZDYwLTQ1MjgtYjE4Yi1hZmUzMDUyMjI2ZDYuanBlZ5KTBc0CWM0BO5MJpmY2MzJlNwY/5jdibgg9dji.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T17:27:30+00:00"
-    },
-    {
-      "id": "0f2cc9303f66b8708d11",
-      "title": "Rrudhani schlenzt Sion gegen den Meister ins Glück",
-      "excerpt": "Sion feiert im Berner Oberland gegen Meister Thun einen 1:0-Sieg. Die Thuner zeigen eine ansprechende Leistung…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/sion-feiert-gegen-thun-einen-10-mini-sieg/n6yyfr5",
-      "image": "https://ocdn.eu/pulscms-transforms/1/-h0ktkuTURBXy8zZjBhMzRiNC04MTVjLTQxMTAtOTA5ZC0wZjhmODVhODM0ZTQuanBlZ5KTBc0CWM0BO5MJpmYxZDFjYgY/ppbomej5oeq.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T17:23:17+00:00"
-    },
-    {
-      "id": "7609e6b66d74beaf593d",
-      "title": "Le FC Sion conclut sa belle année 2026 par un succès à Thoune",
-      "excerpt": "Le FC Sion a finalement pris le dessus sur le FC…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/football-le-fc-sion-conclut-son-annee-par-un-succes-a-thoune/3mbkn2x",
-      "image": "https://ocdn.eu/pulscms-transforms/1/u3pktkuTURBXy8wODc1NmMzMi1hODIxLTQyNDctYWQ0MC00MjZiNjRiMmViMjguanBlZ5KTBc0CWM0BO5MJpmUzYTc3ZgY/6kylil8cslx.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T17:21:27+00:00"
-    },
-    {
-      "id": "ca8b6e294303272b4db3",
-      "title": "Tessiner Verteidiger erlebt Horror-Nachmittag",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Noten vom 2:2 von Lugano gegen Vaduz.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-lugano-noten-gegen-vaduz-runde-18/5m25b5z",
-      "image": "https://ocdn.eu/pulscms-transforms/1/AP6ktkuTURBXy84ODMxYjBhZC02ZDViLTQ1ZDEtYWEwNi1jOTA2NTBhMzMzMWQuanBlZ5KTBc0CWM0BO5MJpjQ3MWU5YwY/0v6n11h4kajd.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T17:19:24+00:00"
     }
   ]
 }
