@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-30T12:54:54.678021+00:00",
-  "updatedAt": "2026-12-30T12:54:54.678021+00:00",
+  "checkedAt": "2026-12-31T13:13:08.107304+00:00",
+  "updatedAt": "2026-12-31T13:13:08.107304+00:00",
   "status": "ok",
   "sources": [
     {
@@ -29,7 +29,7 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Blick",
@@ -50,17 +50,67 @@
       "language": "fr",
       "url": "https://partner-feeds.20min.ch/rss/20minutes/sports/football",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "20 Minuten",
       "language": "de",
       "url": "https://partner-feeds.20min.ch/rss/20minuten/sport/fussball",
       "ok": true,
-      "count": 5
+      "count": 4
     }
   ],
   "articles": [
+    {
+      "id": "68a5f81b79eda1c312dd",
+      "title": "«Ce serait stupide de vouloir déséquilibrer tout ça»",
+      "excerpt": "C'est dans la peau du troisième de Super League que le FC Sion aborde l'année 2027…",
+      "url": "https://www.blick.ch/fr/sport/football/super_league/football-barthelemy-constantin-parle-du-mercato-sedunois/t5qre9s",
+      "image": "https://ocdn.eu/pulscms-transforms/1/EYsktkuTURBXy9iNWUyNzQ1My04ZGQ1LTRlYjctYjg3Ni1hNWVjMzU2NTEyM2QuanBlZ5KTBc0CWM0BO5MJpjU5OTA0NgY/qcbzuicyjkb.jpg",
+      "source": "Blick",
+      "language": "fr",
+      "publishedAt": "2026-12-31T07:18:30+00:00"
+    },
+    {
+      "id": "c375e0a4f51cb65bc567",
+      "title": "Das waren die Schweizer Fussball-Zitate des Jahres",
+      "excerpt": "Die Schweizer Super League sorgte auch 2026 für Dramen, Lacher, Tränen und Jubelstürme. Ein Rückblick in Zitaten.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/das-waren-die-schweizer-fussball-zitate-des-jahres/7jl94lc",
+      "image": "https://ocdn.eu/pulscms-transforms/1/GL1ktkuTURBXy9kNjVlNjk4ZS0xNDQwLTRlYWUtYmNjOS1iN2JjZjMxNGZlZDAuanBlZ5KTBc0CWM0BO5MJpjllYzBjYQY/145b80s8fuaq.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-30T23:00:26+00:00"
+    },
+    {
+      "id": "cc50eadff73aaf4ceddc",
+      "title": "Sion legt so früh los wie niemand – kommt noch ein Verteidiger?",
+      "excerpt": "Die Fleissnote gibt es nicht mal mehr in der Primarschule. Für den…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/der-fc-sion-legt-im-oberwallis-so-frueh-los-wie-sonst-niemand/c79ebs6",
+      "image": "https://ocdn.eu/pulscms-transforms/1/vw2ktkuTURBXy8zOTMwZWIxYi04MTE4LTQ0M2QtYTFiZS00MzFlZGFmODZjMGIuanBlZ5KTBc0CWM0BO5MJpjVjNjQ4ZAY/yhelabx972.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-30T19:05:19+00:00"
+    },
+    {
+      "id": "a34b5d706ce0f79b99d8",
+      "title": "Wer sind die besten Aussenverteidiger der Hinrunde?",
+      "excerpt": "Das Spitzentrio YB, Lugano und Sion stellt jeweils gleich zwei Spieler in den Top 10. Das sind…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-wer-sind-die-besten-aussenverteidiger-der-hinrunde/ckjt8v5",
+      "image": "https://ocdn.eu/pulscms-transforms/1/J0pktkuTURBXy8xMWEzMWI1MS0zNTAyLTRkYWYtOGY3MS0yNWI3YmEzOWU5MzYuanBlZ5KTBc0CWM0BO5MJpjE4ZWU5YgY/mkgxtxs2eu.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-30T17:04:22+00:00"
+    },
+    {
+      "id": "a89eb2815c2b383aa65d",
+      "title": "Un joueur de Saint-Gall fait le buzz avec une raclette revisitée",
+      "excerpt": "Arrivé en Suisse orientale à l'été 2025, le défenseur allemand Tom Gaal a…",
+      "url": "https://www.20min.ch/fr/story/football-un-joueur-de-saint-gall-fait-le-buzz-avec-une-raclette-revisitee-103693815",
+      "image": "https://image.20min.ch/2026/12/30/9f6b4391-9dd9-46dc-abc3-08ebcc651305.jpg?s=55ea9659de5ad9e77f1560abff38c49f",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2026-12-30T15:54:17+00:00"
+    },
     {
       "id": "59bc9f95b06e109a737b",
       "title": "Le Vaudois Andrea Binotto nouveau coach de Rapperswil-Jona",
@@ -1050,56 +1100,6 @@
       "source": "Blick",
       "language": "fr",
       "publishedAt": "2026-12-20T20:16:24+00:00"
-    },
-    {
-      "id": "6d87121343fd2d09dad0",
-      "title": "Die Sittener Flügelzange sticht heraus",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Sion-Noten zum 1:0-Sieg gegen Thun.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/sion-noten-zum-10-sieg-gegen-meister-thun/70lz18d",
-      "image": "https://ocdn.eu/pulscms-transforms/1/8vXktkuTURBXy8xMWM0NjAwYi1mZTYwLTRkOGEtYjA2OS01OGI5NmU5MThjYzMuanBlZ5KTBc0CWM0BO5MJpmJlZDQxOQY/9hmnkyl0u65.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T19:39:59+00:00"
-    },
-    {
-      "id": "0189bc30532eeb19ab2b",
-      "title": "Einer sticht heraus – der Sturm fällt ab",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Thun-Noten zur 0:1-Niederlage gegen Sion.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/thun-noten-zur-01-pleite-gegen-sion/1wc4s6l",
-      "image": "https://ocdn.eu/pulscms-transforms/1/cIHktkuTURBXy85Y2E5YTljZC05YmMwLTQ4NTgtYWFhNy1iYTkzZTc2Njc3N2EuanBlZ5KTBc0CWM0BO5MJpjQwNWMzMgY/s7xsizet7wl.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T19:37:41+00:00"
-    },
-    {
-      "id": "4ffedd76c4feb587a7f3",
-      "title": "Pendant les fêtes, Servette va devoir soigner les têtes",
-      "excerpt": "Battus sur leur pelouse par les YB (1-2), les Servettiens n’ont encore une fois pas…",
-      "url": "https://www.20min.ch/fr/story/football-pendant-les-fetes-servette-va-devoir-soigner-les-tetes-103689146",
-      "image": "https://image.20min.ch/2026/12/20/13f19c20-258b-4104-947c-e63daf515576.jpg?s=2bac63f8688114a112c36a53ef3ff161",
-      "source": "20 minutes",
-      "language": "fr",
-      "publishedAt": "2026-12-20T19:25:35+00:00"
-    },
-    {
-      "id": "3ef3bf980f5259f18de9",
-      "title": "«Ce n’est pas illusoire d’imaginer aller plus haut»",
-      "excerpt": "Les Sédunois avaient le sourire après leur dernière victoire de l'année, à Thoune. Tout le FC…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/football-le-fc-sion-affiche-ses-ambitions-pour-2027/0pqhgv7",
-      "image": "https://ocdn.eu/pulscms-transforms/1/NgxktkuTURBXy9iOWRjODlhNS0yZGFhLTQ5MGQtOTBjZS0wNmY5NDU4N2QwZGUuanBlZ5KTBc0CWM0BO5MJpmYyYjk1MQY/j6ouqb6z3v.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T18:52:14+00:00"
-    },
-    {
-      "id": "4f41bc1a1da93b7067b8",
-      "title": "Neuzugang von Chelsea bleibt unter den Erwartungen",
-      "excerpt": "Wer hat wie abgeschnitten? Hier findest du die Servette-Noten zur 1:2-Niederlage gegen YB.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-servette-noten-gegen-yb-runde-18/4vzj100",
-      "image": "https://ocdn.eu/pulscms-transforms/1/yZUktkuTURBXy8xMjZkMGMzOS05ZTQ3LTQ4M2EtYWZiZi0zZmM2ZTFhMzRiNjYuanBlZ5KTBc0CWM0BO5MJpjQ2NWYxMAY/b9u0h9uk6av.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T18:49:41+00:00"
     }
   ]
 }
