@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-31T13:13:08.107304+00:00",
-  "updatedAt": "2026-12-31T13:13:08.107304+00:00",
+  "checkedAt": "2027-01-01T13:44:32.452853+00:00",
+  "updatedAt": "2027-01-01T13:44:32.452853+00:00",
   "status": "ok",
   "sources": [
     {
@@ -29,7 +29,7 @@
       "language": "fr",
       "url": "https://www.blick.ch/fr/sport/football/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "Blick",
@@ -61,6 +61,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "3aedc8c8297c4af09bb5",
+      "title": "Samuel Essende chasse les légendes du Servette FC",
+      "excerpt": "Samuel Essende a affolé les compteurs avant Noël: 22 buts en 18 journées de championnat! L'attaquant…",
+      "url": "https://www.blick.ch/fr/sport/football/super_league/samuel-essende-chasse-les-legendes-du-servette-fc/epk9062",
+      "image": "https://ocdn.eu/pulscms-transforms/1/QU3ktkuTURBXy9lYmIyNDcwNC0wZjdmLTRlNWYtYWE3MS1hMDQzNjQ5MmEzZjQuanBlZ5KTBc0CWM0BO5MJpjEwMGE4OAY/zj05tbrhar.jpg",
+      "source": "Blick",
+      "language": "fr",
+      "publishedAt": "2026-12-31T19:55:19+00:00"
+    },
+    {
+      "id": "7144d4f3695f8184a505",
+      "title": "Essende ist den Schweizer Legenden schon jetzt voraus",
+      "excerpt": "Mit 22 Treffern nach 18 Runden verabschiedete sich YB-Stürmer Samuel Essende (28) vor Weihnachten in die…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/samuel-essende-ist-den-schweizer-legenden-schon-jetzt-voraus/34hvk5x",
+      "image": "https://ocdn.eu/pulscms-transforms/1/nepktkuTURBXy9lYmIyNDcwNC0wZjdmLTRlNWYtYWE3MS1hMDQzNjQ5MmEzZjQuanBlZ5KTBc0CWM0BO5MJpjQ3OTM1MQY/x564h8b5ze.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-31T17:32:18+00:00"
+    },
+    {
+      "id": "a32180a9395293865299",
+      "title": "Ein Barcelona-Superstar ist der beste Klub-Knipser 2026",
+      "excerpt": "Mit den Mittwochs-Spielen endete das Fussball-Jahr auch in England. Bester Torschütze in England 2026 ist wenig überraschend…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/raphinha-bester-knipser-2026-winsley-boteli-schweizer-nummer-1/9wfj0le",
+      "image": "https://ocdn.eu/pulscms-transforms/1/YNbktkuTURBXy9lNThhODkyYS1jNjNkLTQ0MmItYWRkOS0yMDkxNDM5OGUzY2UuanBlZ5KTBc0CWM0BO5MJpjg3NTY3NQY/e6z2249hxdg.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2026-12-31T15:26:41+00:00"
+    },
     {
       "id": "68a5f81b79eda1c312dd",
       "title": "«Ce serait stupide de vouloir déséquilibrer tout ça»",
@@ -1066,40 +1096,6 @@
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-20T23:02:50+00:00"
-    },
-    {
-      "id": "487eb6ecab2911ed2afe",
-      "title": "Merci für 2026!",
-      "excerpt": "1. Mannschaft",
-      "url": "https://www.bscyb.ch/news?nid=17770",
-      "image": "https://bscyb.ch/cgi-bin/news/17770-news-3-20261221164604.jpg",
-      "source": "BSC Young Boys",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-20T23:00:00+00:00",
-      "dateOnly": true
-    },
-    {
-      "id": "099b84fcc630b3ff3547",
-      "title": "Géraldine Ess wechselt zum FC St. Gallen",
-      "excerpt": "Transfer",
-      "url": "https://www.bscyb.ch/news?nid=17769",
-      "image": "https://bscyb.ch/cgi-bin/news/17769-news-3-20261221140012.jpg",
-      "source": "BSC Young Boys",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-20T23:00:00+00:00",
-      "dateOnly": true
-    },
-    {
-      "id": "98e0effe41f032be16a1",
-      "title": "Le poissard Kreshnik Hajrizi termine mal son année",
-      "excerpt": "Si l'année 2026 s'est terminée sur une note positive pour le FC Sion, un point noir…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/football-le-poissard-kreshnik-hajrizi-termine-mal-son-annee/4r193sx",
-      "image": "https://ocdn.eu/pulscms-transforms/1/70JktkuTURBXy9jOWJkNDFiOS1jN2Y4LTQzNjAtOTk3ZC1jMWZmYmRiMmM5M2UuanBlZ5KTBc0CWM0BO5MJpjkwYTRmZAY/d96hitomhf7.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-20T20:16:24+00:00"
     }
   ]
 }
