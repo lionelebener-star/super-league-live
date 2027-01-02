@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2027-01-01T13:44:32.452853+00:00",
-  "updatedAt": "2027-01-01T13:44:32.452853+00:00",
+  "checkedAt": "2027-01-02T12:20:53.399973+00:00",
+  "updatedAt": "2027-01-02T12:20:53.399973+00:00",
   "status": "ok",
   "sources": [
     {
@@ -36,7 +36,7 @@
       "language": "de",
       "url": "https://www.blick.ch/sport/fussball/superleague/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 10
     },
     {
       "name": "20 minutes",
@@ -50,17 +50,139 @@
       "language": "fr",
       "url": "https://partner-feeds.20min.ch/rss/20minutes/sports/football",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "20 Minuten",
       "language": "de",
       "url": "https://partner-feeds.20min.ch/rss/20minuten/sport/fussball",
       "ok": true,
-      "count": 4
+      "count": 3
     }
   ],
   "articles": [
+    {
+      "id": "0ee40f327eec2f6c425b",
+      "title": "Corsin Konietzke prolonge son aventure au FC Vaduz jusqu’en fin de saison",
+      "excerpt": "Le FC Saint-Gall prolonge jusqu’à la fin de la saison le prêt…",
+      "url": "https://www.blick.ch/fr/sport/football/fc-vaduz-le-pret-de-corsin-konietzke-prolonge/eytbpt1",
+      "image": "https://ocdn.eu/pulscms-transforms/1/CUrktkuTURBXy84NGY4OGRiMy01YWU3LTRmY2ItYWMzMS1kN2RlNzM4YzRlYTUuanBlZ5KTBc0CWM0BO5MJpjI2NjZmYwY/qf0ohf7idfb.jpg",
+      "source": "Blick",
+      "language": "fr",
+      "publishedAt": "2027-01-02T11:48:42+00:00"
+    },
+    {
+      "id": "83f7ba3c836dba390ad9",
+      "title": "FCL holt Eigengewächs zurück – und gibt es direkt weiter",
+      "excerpt": "Für Mattia Walker gehts nach seiner Leihe beim FC Vaduz nun beim SC Kriens…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/fcl-holt-walker-zurueck-und-leiht-ihn-an-kriens-aus/lly8rnw",
+      "image": "https://ocdn.eu/pulscms-transforms/1/LKQktkuTURBXy83Y2Y0OTQ0YS02MzMyLTRmMGItYTkzOS1jNTdiNmM2M2I4NmMuanBlZ5KTBc0CWM0BO5MJpmUzNjE3ZAY/nsmdj5w488l.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2027-01-02T11:33:45+00:00"
+    },
+    {
+      "id": "2fbd0b16a888a51b8c83",
+      "title": "Ex-FCZ-Goalie startet nach Rücktritt in neuem Job voll durch",
+      "excerpt": "Nur wenige Profifussballer haben finanziell ausgesorgt. Die meisten müssen nach dem Karriereende beruflich neu anfangen…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/zivko-kostadinovic-und-der-neustart-nach-der-fussballkarriere/xhr7nf8",
+      "image": "https://ocdn.eu/pulscms-transforms/1/wiPktkuTURBXy85OTViMGFmMi1jZjk4LTRhZjctOTFhOC00ZGNlMWE1MmE3MDcuanBlZ5KTBc0CWM0BO5MJpmZlZWEzOAY/0ggv2adq0fga.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2027-01-02T11:09:22+00:00"
+    },
+    {
+      "id": "63bac69a64a22ed0990d",
+      "title": "Espen geben zum Jahresstart diverse Kadermutationen bekannt",
+      "excerpt": "Eine Leihe wird verlängert, eine beendet und ein Spieler verabschiedet: Der FC St. Gallen gibt diverse Kadermutationen…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/muslija-kehrt-zum-fcsg-zurueck-bujard-verlaesst-die-espen/jvnep2h",
+      "image": "https://ocdn.eu/pulscms-transforms/1/fYwktkuTURBXy80MDJjZjdjYi0xZDA0LTQxOTItYTU1Yy0xZDBmZDZkNjY2NWEuanBlZ5KTBc0CWM0BO5MJpmU5YWVlYgY/3if96fhvyh7.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2027-01-02T10:19:09+00:00"
+    },
+    {
+      "id": "3d03cf80d4f9bab56dd2",
+      "title": "Wer sind die besten Zehner der Hinrunde?",
+      "excerpt": "Einer der besten Zehner der ersten Saisonhälfte spielt noch für YB, ein anderer könnte es bald wieder…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-das-sind-die-besten-zehner-der-hinrunde/kerkcb5",
+      "image": "https://ocdn.eu/pulscms-transforms/1/vuzktkuTURBXy8wYmQ0YzI5My0zMTEyLTQwNjctOTAxOC0zNGVmOWFiYWQwMmQuanBlZ5KTBc0CWM0BO5MJpjIzZTJhNgY/pf5lace20fs.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2027-01-02T10:02:37+00:00"
+    },
+    {
+      "id": "b4f58ea6ccb696a4993b",
+      "title": "GC löst Vertrag mit Verteidiger auf",
+      "excerpt": "Die Wege von GC und Maximilian Ullmann trennen sich vorzeitig. Das teilt der Klub mit.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/maximilian-ullmann-vertrag-bei-gc-aufgeloest/wlqhbc9",
+      "image": "https://ocdn.eu/pulscms-transforms/1/HyjktkuTURBXy84NTZlMDMzNS0zOTQ3LTQ0ZTYtYmU3Yi01NWU4NTQ0MTUxMGYuanBlZ5KTBc0CWM0BO5MJpjhjMmMxZQY/ybgc4o01drm.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2027-01-02T09:42:15+00:00"
+    },
+    {
+      "id": "2ba9efd1aec0b5e0fbe2",
+      "title": "Il n’a pas encore commencé à travailler qu’il mène déjà 1-0",
+      "excerpt": "Christian Eichner, nouvel entraîneur de Bâle, bénéficiera d’un cadeau de bienvenue bien involontaire…",
+      "url": "https://www.20min.ch/fr/story/football-il-n-a-pas-encore-commence-a-travailler-qu-il-mene-deja-1-0-103694844",
+      "image": "https://image.20min.ch/2026/12/31/ee4badf7-bc75-4d62-8396-e17e25e87c51.jpg?s=5ae4db3e8e0fd49af92689b664207059",
+      "source": "20 minutes",
+      "language": "fr",
+      "publishedAt": "2027-01-02T06:12:56+00:00"
+    },
+    {
+      "id": "03a59c3f68bba1d3cfdb",
+      "title": "Lugano-Leistungsträger geht in die Serie A",
+      "excerpt": "Mattia Zanotti steht beim FC Lugano vor dem Absprung. Der Aussenverteidiger wechselt wohl in die Serie A.",
+      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-neuigkeiten-zum-fc-lugano/ffbn7gt",
+      "image": "https://ocdn.eu/pulscms-transforms/1/5SPktkuTURBXy84YmEwMDZhNC01ZThhLTQ2YzUtODZjZC04ODVjNjI1NzYzOTQuanBlZ5KTBc0CWM0BO5MJpjJkNDc0ZQY/w0dny49oqfn.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2027-01-01T16:35:18+00:00"
+    },
+    {
+      "id": "c891c8094013de5db707",
+      "title": "Das sind die besten Mittelfeldspieler der Hinrunde",
+      "excerpt": "Während Lugano zwei der drei Besten stellt, schafft es nur ein Spieler des Leaders unter die Top…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/super-league-das-sind-die-besten-mittelfeldspieler-der-hinrunde/7s51435",
+      "image": "https://ocdn.eu/pulscms-transforms/1/ex9ktkuTURBXy9iZjQyOTEzYS0zMWVlLTRmZDEtYTUxOC0yMDNkOGZhOTA1MGMuanBlZ5KTBc0CWM0BO5MJpjE4NTQyOQY/i544ty2jow.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2027-01-01T15:14:50+00:00"
+    },
+    {
+      "id": "a818b365b22cb4db7efc",
+      "title": "GC leiht Verteidiger nach Italien aus",
+      "excerpt": "Dorian Paloschi spielt für den Rest der Saison bei Pro Vercelli, der Innenverteidiger soll beim Partnerklub der Grasshoppers…",
+      "url": "https://www.blick.ch/sport/fussball/superleague/dorian-paloschi-gc-verteidiger-leihweise-zu-pro-vercelli/jv0qqrc",
+      "image": "https://ocdn.eu/pulscms-transforms/1/U2EktkuTURBXy84Njk0Zjg3Yi02MGMxLTQxMDUtYjliMi0wYjc5ZTZhMmFjNDIuanBlZ5KTBc0CWM0BO5MJpmRjMzI4MwY/1csqgriv4r8.jpg",
+      "source": "Blick",
+      "language": "de",
+      "publishedAt": "2027-01-01T13:52:27+00:00"
+    },
+    {
+      "id": "dac7019c518fd0689606",
+      "title": "Paloschi prêté en Italie - Tickers BSL",
+      "excerpt": "Vous retrouvez ici au fil des jours et des semaines toute l’actualité des transferts (et générale) en…",
+      "url": "https://sfl.ch/articles/paloschi-prete-en-italie-tickers-bsl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1588578.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "fr",
+      "publishedAt": "2027-01-01T07:00:00+00:00"
+    },
+    {
+      "id": "aaf7e37aaf3365b6e8a0",
+      "title": "Paloschi leihweise nach Italien - Aktuelle News aus der BSL",
+      "excerpt": "Hier findest du eine Übersicht über alle News aus der Super League.…",
+      "url": "https://sfl.ch/de/articles/paloschi-leihweise-nach-italien-aktuelle-news-aus-der-bsl",
+      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1588578.jpg",
+      "source": "Swiss Football League",
+      "official": true,
+      "language": "de",
+      "publishedAt": "2027-01-01T06:30:00+00:00"
+    },
     {
       "id": "3aedc8c8297c4af09bb5",
       "title": "Samuel Essende chasse les légendes du Servette FC",
@@ -974,128 +1096,6 @@
       "source": "Blick",
       "language": "de",
       "publishedAt": "2026-12-21T12:06:08+00:00"
-    },
-    {
-      "id": "d168e31fb5a7a8a70e6d",
-      "title": "Servette a été mal payé face à YB, Jocelyn Gourvennec reste positif",
-      "excerpt": "Servette aurait sans doute mérité mieux que cette défaite 2-1 face à…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/servette-a-ete-mal-paye-face-a-yb-jocelyn-gourvennec-reste-positif/cnty0kj",
-      "image": "https://ocdn.eu/pulscms-transforms/1/8ELktkuTURBXy9lMTBkYjcxZC0zOGYwLTRlYzYtOTk0Yy1lYWM4OWRmMjI3MDguanBlZ5KTBc0CWM0BO5MJpjg4ZGQ1NwY/e7abqu3v2em.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-21T11:39:44+00:00"
-    },
-    {
-      "id": "d4d3bfb2159a14f2e04a",
-      "title": "Vaduz-Goalie wird für zwei Spiele gesperrt",
-      "excerpt": "Verlängerte Winterpause für Leon Schaffran. Der Vaduz-Keeper verpasst die ersten beiden Spiele im neuen Jahr gesperrt.",
-      "url": "https://www.blick.ch/sport/fussball/superleague/leon-schaffran-zwei-spielsperren-nach-rot-wegen-notbremse/c07w7d7",
-      "image": "https://ocdn.eu/pulscms-transforms/1/kVjktkuTURBXy9hZTllMjhhYS0xZDcxLTQ4MmMtOWNiMy0yYzAyYjUwYzMxMTQuanBlZ5KTBc0CWM0BO5MJpmUxYTA2OAY/2wl2c6cvxfv.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-21T10:36:29+00:00"
-    },
-    {
-      "id": "5b6df645a289cb2b781b",
-      "title": "L'entraîneur du FC Thoune dénonce un calendrier infernal",
-      "excerpt": "Battu par Sion (0-1), le FC Thoune termine une première moitié de saison éprouvante. Après 33…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/thoune-champion-en-titre-na-gagne-quune-fois-a-domicile-cette-saison/lssxgzj",
-      "image": "https://ocdn.eu/pulscms-transforms/1/PBVktkuTURBXy85Y2E5YTljZC05YmMwLTQ4NTgtYWFhNy1iYTkzZTc2Njc3N2EuanBlZ5KTBc0CWM0BO5MJpmUzOWFlOQY/mwy8ewwsmt.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-21T10:31:07+00:00"
-    },
-    {
-      "id": "da88320072e29ff089db",
-      "title": "Thun-Coach Privitelli sauer wegen Spielplan",
-      "excerpt": "Der FC Thun verliert zu Hause gegen Sion 0:1 und bleibt bei einem Heimsieg in dieser Super-League-Saison. Trainer Gian-Luca…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/meister-thun-hat-in-dieser-saison-erst-einmal-zuhause-gewonnen/jdb68qx",
-      "image": "https://ocdn.eu/pulscms-transforms/1/K1VktkuTURBXy85Y2E5YTljZC05YmMwLTQ4NTgtYWFhNy1iYTkzZTc2Njc3N2EuanBlZ5KTBc0CWM0BO5MJpjc1MDEzNgY/7fv27toluvn.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-21T10:10:56+00:00"
-    },
-    {
-      "id": "8528ce61348180e609c2",
-      "title": "Wähle jetzt deinen Spieler der 18. Super-League-Runde!",
-      "excerpt": "Auch in der letzten Super-League-Runde des Jahres wissen einige Akteure zu überzeugen. Fünf von ihnen schaffen es…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/das-blick-voting-zum-spieler-der-18-super-league-runde/ebbr4qm",
-      "image": "https://ocdn.eu/pulscms-transforms/1/VxbktkuTURBXy81MjhhOTcwYS0zNDYyLTQzNjctYTA2MC05ZTM3M2MxNmI3NjEuanBlZ5KTBc0CWM0BO5MJpmQ2Yjk2NgY/lksc36g5chs.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-21T09:48:22+00:00"
-    },
-    {
-      "id": "a36075fcc613c66f7933",
-      "title": "«David Degen soll seine Anteile unter den Weihnachtsbaum legen»",
-      "excerpt": "Was wünschen sich die Fans des FC Basel für die Weihnachtszeit? Was wollen sie Präsident…",
-      "url": "https://www.20min.ch/video/fcb-fans-david-degen-soll-seine-anteile-unter-den-weihnachtsbaum-legen-103688824",
-      "image": "https://image.20min.ch/2026/12/21/572d4e51-2fdd-42f2-87e6-9198266f733d.png?s=c0549df3875cd07861bc9c1403a033b7",
-      "source": "20 Minuten",
-      "language": "de",
-      "publishedAt": "2026-12-21T09:09:58+00:00"
-    },
-    {
-      "id": "8a2548019fec1a40bcab",
-      "title": "Deux matches contre Schaffran, un pour Ruiz",
-      "excerpt": "Leon Schaffran manquera deux rencontres, Joel Ruiz un match. Six autres joueurs devront faire l’impasse sur la…",
-      "url": "https://sfl.ch/articles/deux-matches-contre-schaffran-un-pour-ruiz",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1635212.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "fr",
-      "publishedAt": "2026-12-21T09:00:00+00:00"
-    },
-    {
-      "id": "8d9efa02243cb9f0eee8",
-      "title": "Zwei Spielsperren für Schaffran, eine für Ruiz",
-      "excerpt": "Leon Schaffran wird für zwei Spiele gesperrt, Joel Ruiz für eine Partie. Sechs weitere Spieler verpassen den…",
-      "url": "https://sfl.ch/de/articles/zwei-spielsperren-fur-schaffran-eine-fur-ruiz",
-      "image": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/FRESHFOCUS_1635212.jpg",
-      "source": "Swiss Football League",
-      "official": true,
-      "language": "de",
-      "publishedAt": "2026-12-21T09:00:00+00:00"
-    },
-    {
-      "id": "e28f44e0b9110468e275",
-      "title": "La victoire valaisanne à Thoune en images",
-      "excerpt": "Le FC Sion s'est imposé à Thoune pour son dernier match de l'année en Super League. Retrouvez…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/la-victoire-valaisanne-a-thoune-en-images/xw7yykx",
-      "image": "https://ocdn.eu/pulscms-transforms/1/lZgktkuTURBXy8wN2UzODRlZi05MjJlLTRiMmUtYWQyZi1hYjMyOWJlZWI3YjkuanBlZ5KTBc0CWM0BO5MJpjRjMGM3NgY/n2gyzorwqz9.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-21T06:42:41+00:00"
-    },
-    {
-      "id": "cfb3ddc059adc39c4d98",
-      "title": "Les highlights de la défaite de Servette face à YB",
-      "excerpt": "Servette termine son année 2026 par une nouvelle défaite. YB s'est imposé à Genève…",
-      "url": "https://www.blick.ch/fr/sport/football/super_league/les-highlights-de-la-defaite-de-servette-face-a-yb/qtr3p9q",
-      "image": "https://ocdn.eu/pulscms-transforms/1/rMZktkuTURBXy9lMTBkYjcxZC0zOGYwLTRlYzYtOTk0Yy1lYWM4OWRmMjI3MDguanBlZ5KTBc0CWM0BO5MJpmRiZGY2MgY/r8kvvlknuzg.jpg",
-      "source": "Blick",
-      "language": "fr",
-      "publishedAt": "2026-12-21T06:40:22+00:00"
-    },
-    {
-      "id": "10c4ed1d30f72184252b",
-      "title": "Samuel Essende et son cousin terrorisent les défenses d'Europe",
-      "excerpt": "Le meilleur buteur de Super League est de la famille du top scorer de D2…",
-      "url": "https://www.20min.ch/fr/story/football-samuel-essende-et-son-cousin-terrorisent-les-defenses-d-europe-103689154",
-      "image": "https://image.20min.ch/2026/12/20/00a9fa4a-b18c-487c-b0b9-4abfe2730dcb.jpg?s=3ba754f1eed6f111348c730ee9046dd6",
-      "source": "20 minutes",
-      "language": "fr",
-      "publishedAt": "2026-12-21T05:05:50+00:00"
-    },
-    {
-      "id": "e8baf0b145a5a57984d5",
-      "title": "Wo Wintermeister YB seine grösste Veränderung sieht",
-      "excerpt": "YB stösst Lugano im letzten Spiel vor der Winterpause noch vom Leaderthron. Trainer Gerardo Seoane (48) spricht…",
-      "url": "https://www.blick.ch/sport/fussball/superleague/gerardo-seoane-yb-trainer-lobt-lugano-fuer-hinrunde/s3pwcxg",
-      "image": "https://ocdn.eu/pulscms-transforms/1/BDCktkuTURBXy8wZTY3MGE1YS02Mzk5LTQzY2YtODA5Mi1mNmI2Yzk0YmIxNjIuanBlZ5KTBc0CWM0BO5MJpmNmOWU3MwY/6zwqhqk1pwq.jpg",
-      "source": "Blick",
-      "language": "de",
-      "publishedAt": "2026-12-20T23:02:50+00:00"
     }
   ]
 }
