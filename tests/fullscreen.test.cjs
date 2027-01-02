@@ -25,3 +25,25 @@ test('system theme color follows selected club on launch and change',()=>{
  assert.equal(meta.content,'#fff4f4');
  assert.equal(meta.content,root.style['--bg']);
 });
+
+const immersiveSource=fs.readFileSync('public/immersive.js','utf8');
+function immersive({android=true,standalone=true,enabled=true,reject=false}={}){
+ let listener,calls=0,options;
+ const document={fullscreenEnabled:enabled,fullscreenElement:null,documentElement:{
+  requestFullscreen(opts){calls++;options=opts;return reject?Promise.reject(new Error('denied')):Promise.resolve();}
+ },addEventListener(type,fn){assert.equal(type,'click');listener=fn;}};
+ vm.runInNewContext(immersiveSource,{document,navigator:{userAgent:android?'Android':'Windows'},matchMedia:()=>({matches:standalone})});
+ return {click({trusted=true,nav=true,button=0}={}){listener?.({isTrusted:trusted,button,target:{closest:()=>nav?{}:null}})},calls:()=>calls,options:()=>options,document};
+}
+test('Android standalone fallback enters fullscreen once on trusted navigation, not on load',()=>{
+ const s=immersive();assert.equal(s.calls(),0);
+ s.click({trusted:false});s.click({nav:false});s.click({button:2});assert.equal(s.calls(),0);
+ s.click();assert.equal(s.calls(),1);assert.equal(s.options().navigationUI,'hide');
+ s.click();assert.equal(s.calls(),1);
+});
+test('fallback respects other modes, unavailable API and denied permissions',async()=>{
+ for(const cfg of [{android:false},{standalone:false},{enabled:false}]){
+  const s=immersive(cfg);s.click();assert.equal(s.calls(),0);
+ }
+ const s=immersive({reject:true});s.click();await Promise.resolve();s.click();assert.equal(s.calls(),1);
+});
