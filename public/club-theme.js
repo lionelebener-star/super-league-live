@@ -14,7 +14,7 @@
   ['#1e5ba3','#4692ce','#f1f7fc','#1c3046'],
   ['#1454a2','#2689ce','#f0f7fd','#1c3046']
  ];
- function apply(value){const n=Number(value),i=Number.isInteger(n)&&n>=0&&n<palettes.length?n:2;const [primary,accent,bg,ink]=palettes[i],root=document.documentElement;root.dataset.clubTheme=String(i);for(const [key,val] of Object.entries({'--green':primary,'--club-accent':accent,'--bg':bg,'--ink':ink,'--soft':`color-mix(in srgb, ${accent} 12%, white)`,'--line':`color-mix(in srgb, ${primary} 16%, white)`,'--muted':`color-mix(in srgb, ${ink} 74%, white)`,'--club-action':i===1?accent:primary,'--club-action-text':i===1?ink:'#ffffff'}))root.style.setProperty(key,val);}
+ function apply(value){const n=Number(value),i=Number.isInteger(n)&&n>=0&&n<palettes.length?n:2;const [primary,accent,bg,ink]=palettes[i],root=document.documentElement;root.dataset.clubTheme=String(i);document.querySelector('meta[name="theme-color"]')?.setAttribute('content',bg);for(const [key,val] of Object.entries({'--green':primary,'--club-accent':accent,'--bg':bg,'--ink':ink,'--soft':`color-mix(in srgb, ${accent} 12%, white)`,'--line':`color-mix(in srgb, ${primary} 16%, white)`,'--muted':`color-mix(in srgb, ${ink} 74%, white)`,'--club-action':i===1?accent:primary,'--club-action-text':i===1?ink:'#ffffff'}))root.style.setProperty(key,val);}
  try{apply(localStorage.getItem('sl-club')??2);}catch{apply(2);}
  document.addEventListener('DOMContentLoaded',()=>{const picker=document.querySelector('#club-select');if(!picker)return;apply(picker.value);picker.addEventListener('change',()=>apply(picker.value));});
 })();
